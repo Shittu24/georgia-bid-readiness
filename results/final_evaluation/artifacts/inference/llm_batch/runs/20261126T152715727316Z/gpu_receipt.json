@@ -1,0 +1,56 @@
+{
+  "course": "CS7050-F26",
+  "credited": true,
+  "declared_netid": "ishittu1",
+  "ended_utc": "2026-11-26T15:32:58.608618+00:00",
+  "entrypoint": {
+    "argv": [
+      "/home/jovyan/project/georgia-bid-readiness/scripts/run_core_llm_gpu.py",
+      "experiments/final_evaluation_v1/inference/llm_batch",
+      "--netid",
+      "ishittu1"
+    ],
+    "file": "/home/jovyan/project/georgia-bid-readiness/scripts/run_core_llm_gpu.py",
+    "notebook": "/home/jovyan/project/georgia-bid-readiness/final_inference_kit/Run_Final_Evaluation.ipynb",
+    "sha256": "472849ce8efa9f154ae17fbc4d5967b52206e8dc6020e8eb686aef37782c6e9c"
+  },
+  "error": null,
+  "gpu_count": 1,
+  "gpu_seconds": 342.75,
+  "gpus": [
+    {
+      "compute_capability": "8.6",
+      "driver_version": "615.71.10",
+      "index": "0",
+      "memory_total": "24576 MiB",
+      "name": "NVIDIA GeForce RTX 3090",
+      "uuid": "GPU-f5fea3ef-0323-34b6-9717-912e089bbf05"
+    }
+  ],
+  "identity": {
+    "jupyterhub_server": "",
+    "jupyterhub_user": "ishittu1@students.kennesaw.edu",
+    "namespace": "ksu-cs7050-fall26",
+    "node": "k8s-chase-ci-07.calit2.optiputer.net",
+    "os_user": "jovyan",
+    "pod": "jupyter-ishittu1-40students-2ekennesaw-2eedu",
+    "python": "3.11.5"
+  },
+  "label": "gbr-core-20261126T152715727316Z",
+  "netid_matches_login": true,
+  "notes": "Qwen/Qwen2.5-3B-Instruct aa8e72537993ba99e69dfaafa59ed015b17504d1; operational section extraction; NF4/FP32; no training",
+  "peak_gpu_memory_bytes": 3084721152,
+  "run_id": "f5a566c1003d",
+  "schema": "cs7050-receipt-1",
+  "started_utc": "2026-11-26T15:27:15.862335+00:00",
+  "status": "ok",
+  "torch": {
+    "available": true,
+    "cuda_available": true,
+    "cuda_version": "12.6",
+    "device_count": 1,
+    "device_name": "NVIDIA GeForce RTX 3090",
+    "torch_version": "2.14.0+cu126"
+  },
+  "wall_seconds": 342.75
+}

@@ -4,7 +4,7 @@ Ibrahim explicitly approved all four separately presented requirements in this c
 
 ## Run on school CPU
 
-Upload `Georgia_Bid_DE_Closeout_v1.zip` and `START_HERE_DE_Closeout.ipynb` to `/home/jovyan/project/georgia-bid-readiness`. Run the installer. It verifies every file and only replaces the two known prior versions of the dbt solicitation summary and DE workflow. It backs those versions up first and rejects unexpected modifications. Then open `notebooks/11_de_closeout.ipynb` and run in order. PostgreSQL must already be running; the same startup commands from the previous DE README apply. No new runtime, GPU, model training or paid API is needed.
+Upload `Georgia_Bid_DE_Closeout_v1.zip` and `install_warehouse_closeout.ipynb` to `/home/jovyan/project/georgia-bid-readiness`. Run the installer. It verifies every file and only replaces the two known prior versions of the dbt solicitation summary and DE workflow. It backs those versions up first and rejects unexpected modifications. Then open `notebooks/11_de_closeout.ipynb` and run in order. PostgreSQL must already be running; the same startup commands from the previous DE README apply. No new runtime, GPU, model training or paid API is needed.
 
 The notebook backs up the database, applies additive migration 005, runs regression tests, previews the review import, commits the authorized decisions, verifies repeat safety, refreshes dbt and backups, and exports the closeout report. The DB importer is transactional and rejects changed drafts, sources, origins, parent reviews, or conflicting newer split reviews. A repeat does not write another review. It never rewrites historical predictions or decisions.
 

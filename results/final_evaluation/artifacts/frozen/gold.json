@@ -1,0 +1,926 @@
+{
+  "status": "approved",
+  "reviewer": "Ibrahim Shittu",
+  "pages": [
+    {
+      "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+      "page_number": 1,
+      "document_id": "decatur-county-ga-dc-2025-02-DC-2025-02-original",
+      "reviewed": true,
+      "text_verified": true,
+      "requirements": [
+        {
+          "gold_id": "DC-P01-R01",
+          "requirement": "Ensure the County receives the proposal no later than 5 p.m. on December 10, 2025.",
+          "condition": null,
+          "deadline_text": "5 p.m. on December 10, 2025",
+          "evidence": [
+            {
+              "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+              "quote": "Residential garbage service providers are solely responsible for ensuring proposals are received by the \ncounty on or before the submittal deadline.  Proposals must be received no later than 5 p.m. on \nDecember 10, 2025 at the address below:"
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P01-R02",
+          "requirement": "Deliver the proposal to Decatur County Board of Commissioners, 203 West Broughton Street, Bainbridge GA, 39817.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+              "quote": "December 10, 2025 at the address below: \n \nDecatur County Board of Commissioners \n203 West Broughton Street \nBainbridge GA, 39817"
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P01-R03",
+          "requirement": "Have the original proposal signed by a representative authorized to bind the company.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+              "quote": "An original copy must be signed by a representative authorized to bind the company.  Proposals \nsubmitted by email are not acceptable and will not be considered.  The original signed submission \nwith the name of the company and RFP title proposal is to be submitted in a sealed package with \nthe name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of \nDecatur County” must be clearly marked on the outside of the packet.  The sealed package must \ninclude one original, seven copies and a USB Drive with a copy of the proposal saved."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P01-R04",
+          "requirement": "Do not submit the proposal by email.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+              "quote": "An original copy must be signed by a representative authorized to bind the company.  Proposals \nsubmitted by email are not acceptable and will not be considered.  The original signed submission \nwith the name of the company and RFP title proposal is to be submitted in a sealed package with \nthe name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of \nDecatur County” must be clearly marked on the outside of the packet.  The sealed package must \ninclude one original, seven copies and a USB Drive with a copy of the proposal saved."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P01-R05",
+          "requirement": "Submit the proposal in a sealed package.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+              "quote": "An original copy must be signed by a representative authorized to bind the company.  Proposals \nsubmitted by email are not acceptable and will not be considered.  The original signed submission \nwith the name of the company and RFP title proposal is to be submitted in a sealed package with \nthe name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of \nDecatur County” must be clearly marked on the outside of the packet.  The sealed package must \ninclude one original, seven copies and a USB Drive with a copy of the proposal saved."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P01-R06",
+          "requirement": "Clearly mark the company name on the outside of the package.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+              "quote": "An original copy must be signed by a representative authorized to bind the company.  Proposals \nsubmitted by email are not acceptable and will not be considered.  The original signed submission \nwith the name of the company and RFP title proposal is to be submitted in a sealed package with \nthe name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of \nDecatur County” must be clearly marked on the outside of the packet.  The sealed package must \ninclude one original, seven copies and a USB Drive with a copy of the proposal saved."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P01-R07",
+          "requirement": "Clearly mark the RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County” on the outside of the package.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+              "quote": "An original copy must be signed by a representative authorized to bind the company.  Proposals \nsubmitted by email are not acceptable and will not be considered.  The original signed submission \nwith the name of the company and RFP title proposal is to be submitted in a sealed package with \nthe name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of \nDecatur County” must be clearly marked on the outside of the packet.  The sealed package must \ninclude one original, seven copies and a USB Drive with a copy of the proposal saved."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P01-R08",
+          "requirement": "Include one original proposal.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+              "quote": "An original copy must be signed by a representative authorized to bind the company.  Proposals \nsubmitted by email are not acceptable and will not be considered.  The original signed submission \nwith the name of the company and RFP title proposal is to be submitted in a sealed package with \nthe name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of \nDecatur County” must be clearly marked on the outside of the packet.  The sealed package must \ninclude one original, seven copies and a USB Drive with a copy of the proposal saved."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P01-R09",
+          "requirement": "Include seven copies of the proposal.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+              "quote": "An original copy must be signed by a representative authorized to bind the company.  Proposals \nsubmitted by email are not acceptable and will not be considered.  The original signed submission \nwith the name of the company and RFP title proposal is to be submitted in a sealed package with \nthe name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of \nDecatur County” must be clearly marked on the outside of the packet.  The sealed package must \ninclude one original, seven copies and a USB Drive with a copy of the proposal saved."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P01-R10",
+          "requirement": "Include a USB drive containing a saved copy of the proposal.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "7453707b13be736a70b0bbdd1cba836bca9970f5052224afe0ab558fc5849482",
+              "quote": "An original copy must be signed by a representative authorized to bind the company.  Proposals \nsubmitted by email are not acceptable and will not be considered.  The original signed submission \nwith the name of the company and RFP title proposal is to be submitted in a sealed package with \nthe name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of \nDecatur County” must be clearly marked on the outside of the packet.  The sealed package must \ninclude one original, seven copies and a USB Drive with a copy of the proposal saved."
+            }
+          ]
+        }
+      ],
+      "approval": {
+        "reviewer": "Ibrahim Shittu",
+        "decision": "approved",
+        "basis": "Explicit user confirmation: yes I approve; page 1 ten labels",
+        "text_verification_note": "Approval of labels recorded; PDF visual verification not independently asserted."
+      }
+    },
+    {
+      "page_id": "bd9bf7cd36cdf67dd8b1853ba0b516714049095d4673d748495fd79ba5a4e0c0",
+      "page_number": 2,
+      "document_id": "decatur-county-ga-dc-2025-02-DC-2025-02-original",
+      "reviewed": true,
+      "text_verified": true,
+      "requirements": [
+        {
+          "gold_id": "DC-P02-R01",
+          "requirement": "Do not change the proposal after the submission deadline.",
+          "condition": "If seeking to change the proposal.",
+          "deadline_text": "after the submittal deadline",
+          "evidence": [
+            {
+              "page_id": "bd9bf7cd36cdf67dd8b1853ba0b516714049095d4673d748495fd79ba5a4e0c0",
+              "quote": "Proposals cannot be changed or withdrawn after the submittal deadline."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P02-R02",
+          "requirement": "Do not withdraw the proposal after the submission deadline.",
+          "condition": "If seeking to withdraw the proposal.",
+          "deadline_text": "after the submittal deadline",
+          "evidence": [
+            {
+              "page_id": "bd9bf7cd36cdf67dd8b1853ba0b516714049095d4673d748495fd79ba5a4e0c0",
+              "quote": "Proposals cannot be changed or withdrawn after the submittal deadline."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P02-R03",
+          "requirement": "Do not include handwritten notations.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "bd9bf7cd36cdf67dd8b1853ba0b516714049095d4673d748495fd79ba5a4e0c0",
+              "quote": "No handwritten notations or \ncorrections will be allowed."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P02-R04",
+          "requirement": "Do not include handwritten corrections.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "bd9bf7cd36cdf67dd8b1853ba0b516714049095d4673d748495fd79ba5a4e0c0",
+              "quote": "No handwritten notations or \ncorrections will be allowed."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P02-R05",
+          "requirement": "Bear all costs of preparing the proposal.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "bd9bf7cd36cdf67dd8b1853ba0b516714049095d4673d748495fd79ba5a4e0c0",
+              "quote": "The responding company is solely responsible for all costs related to the \npreparation of the proposal."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P02-R06",
+          "requirement": "Clearly and specifically note any exceptions to the RFP conditions in the proposal.",
+          "condition": "If taking exceptions to the RFP conditions.",
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "bd9bf7cd36cdf67dd8b1853ba0b516714049095d4673d748495fd79ba5a4e0c0",
+              "quote": "Submission of a proposal indicates acceptance by the \ncompany of the conditions contained in the request for proposals, unless clearly and specifically \nnoted in the proposal submitted and confirmed in the contract between the Decatur County Board of \nCommissioners and the firm selected."
+            }
+          ]
+        }
+      ],
+      "approval": {
+        "reviewer": "Ibrahim Shittu",
+        "decision": "approved",
+        "basis": "Explicit user confirmation: yes; six page-2 labels and removal of draft label 7."
+      }
+    },
+    {
+      "page_id": "04108b4bbbe184064bac8f490219d7b831b3101cf426cf74e10dabb242b6cbbc",
+      "page_number": 3,
+      "document_id": "decatur-county-ga-dc-2025-02-DC-2025-02-original",
+      "reviewed": true,
+      "text_verified": true,
+      "requirements": [
+        {
+          "gold_id": "DC-P03-R01",
+          "requirement": "Provide eight complete hard copies of the proposal.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "04108b4bbbe184064bac8f490219d7b831b3101cf426cf74e10dabb242b6cbbc",
+              "quote": "Eight (8) complete copies of the residential garbage collection service proposals in a hard copy form \nand a flash drive with the proposal."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P03-R02",
+          "requirement": "Provide a flash drive containing the proposal.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "04108b4bbbe184064bac8f490219d7b831b3101cf426cf74e10dabb242b6cbbc",
+              "quote": "Eight (8) complete copies of the residential garbage collection service proposals in a hard copy form \nand a flash drive with the proposal."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P03-R03",
+          "requirement": "Request explanations or clarifications in writing.",
+          "condition": "If requesting an explanation or clarification.",
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "04108b4bbbe184064bac8f490219d7b831b3101cf426cf74e10dabb242b6cbbc",
+              "quote": "Any explanation or clarification desired by a \nrespondent must be requested of the County representative in writing no later than 5 p.m. EST on \nNovember 21, 2025."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P03-R04",
+          "requirement": "Submit clarification requests no later than 5 p.m. EST on November 21, 2025.",
+          "condition": "If requesting an explanation or clarification.",
+          "deadline_text": "5 p.m. EST on November 21, 2025",
+          "evidence": [
+            {
+              "page_id": "04108b4bbbe184064bac8f490219d7b831b3101cf426cf74e10dabb242b6cbbc",
+              "quote": "Any explanation or clarification desired by a \nrespondent must be requested of the County representative in writing no later than 5 p.m. EST on \nNovember 21, 2025."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P03-R05",
+          "requirement": "Submit questions by email.",
+          "condition": "If submitting questions.",
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "04108b4bbbe184064bac8f490219d7b831b3101cf426cf74e10dabb242b6cbbc",
+              "quote": "Deadline for submitting questions by email   November 21, 2025"
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P03-R06",
+          "requirement": "Submit the proposal by December 10, 2025.",
+          "condition": null,
+          "deadline_text": "December 10, 2025",
+          "evidence": [
+            {
+              "page_id": "04108b4bbbe184064bac8f490219d7b831b3101cf426cf74e10dabb242b6cbbc",
+              "quote": "Proposal submittal deadline     December 10, 2025"
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P03-R07",
+          "requirement": "Direct RFP inquiries to Randy Williams, Operations Manager (rwilliams@decaturcountyga.gov; (229) 248-3030 ext. 2).",
+          "condition": "If making an RFP inquiry.",
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "04108b4bbbe184064bac8f490219d7b831b3101cf426cf74e10dabb242b6cbbc",
+              "quote": "Inquires concerning the Request for Proposals and the subject of the Request for Proposals must be \nmade to: \n \nRandy Williams \nOperations Manager – rwilliams@decaturcountyga.gov or (229) 248-3030 ext. 2"
+            }
+          ]
+        }
+      ],
+      "approval": {
+        "reviewer": "Ibrahim Shittu",
+        "decision": "approved",
+        "basis": "Explicit user confirmation: yes; seven page-3 labels."
+      }
+    },
+    {
+      "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+      "page_number": 4,
+      "document_id": "decatur-county-ga-dc-2025-02-DC-2025-02-original",
+      "reviewed": true,
+      "text_verified": true,
+      "requirements": [
+        {
+          "gold_id": "DC-P04-R01",
+          "requirement": "Do not submit proposals by email.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "Proposals submitted by email are not acceptable and will not be considered.  An original signed \nproposal is to be submitted in a sealed package with the name of the Company and RFP title \n“Residential Garbage Services for the Unincorporated Areas of Decatur County."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R02",
+          "requirement": "Submit one original signed proposal.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "Proposals submitted by email are not acceptable and will not be considered.  An original signed \nproposal is to be submitted in a sealed package with the name of the Company and RFP title \n“Residential Garbage Services for the Unincorporated Areas of Decatur County."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R03",
+          "requirement": "Submit the proposal in a sealed package.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "Proposals submitted by email are not acceptable and will not be considered.  An original signed \nproposal is to be submitted in a sealed package with the name of the Company and RFP title \n“Residential Garbage Services for the Unincorporated Areas of Decatur County."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R04",
+          "requirement": "Label the package with the company name.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "Proposals submitted by email are not acceptable and will not be considered.  An original signed \nproposal is to be submitted in a sealed package with the name of the Company and RFP title \n“Residential Garbage Services for the Unincorporated Areas of Decatur County."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R05",
+          "requirement": "Label the package with the RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County.”",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "Proposals submitted by email are not acceptable and will not be considered.  An original signed \nproposal is to be submitted in a sealed package with the name of the Company and RFP title \n“Residential Garbage Services for the Unincorporated Areas of Decatur County."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R06",
+          "requirement": "Ensure receipt by the County no later than 5 p.m. on December 10, 2025.",
+          "condition": null,
+          "deadline_text": "5 p.m. on December 10, 2025",
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "The proposal shall be received by Decatur County by no later than 5 p.m. on December 10, 2025 in \norder for it to be considered."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R07",
+          "requirement": "Send the proposal to Decatur County Board of Commissioners, 203 W. Broughton Street/P.O. Box 726, Bainbridge, GA 39817/39818.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "sent to: \n \nDecatur County Board of Commissioners \n203 W. Broughton Street/P .O. Box 726 \nBainbridge, GA 39817/39818"
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R08",
+          "requirement": "Submit seven copies of the proposal.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "The \ncompany shall submit one (1) original signed proposal and seven (7) copies.  The following \ninformation shall be included:"
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R09",
+          "requirement": "Include a letter expressing interest in being considered for the service.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "1. Letter of Interest: Please include a letter expressing the company’s interest in being considered \nfor the service.  Include a statement regarding the company’s availability and capability to \ndedicate time, personnel and resources to this service."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R10",
+          "requirement": "Include a statement of availability and capability to dedicate time, personnel and resources to the service.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "1. Letter of Interest: Please include a letter expressing the company’s interest in being considered \nfor the service.  Include a statement regarding the company’s availability and capability to \ndedicate time, personnel and resources to this service."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R11",
+          "requirement": "Include a statement demonstrating understanding of the proposed service.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "2. Understanding and Approach: Please include a statement demonstrating your understanding \nof the proposed service.  Describe your approach to achieving the service successfully, \nmethodologies, technologies and processes you would employ."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R12",
+          "requirement": "Describe the proposed approach, methodologies, technologies and processes for delivering the service.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "2. Understanding and Approach: Please include a statement demonstrating your understanding \nof the proposed service.  Describe your approach to achieving the service successfully, \nmethodologies, technologies and processes you would employ."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R13",
+          "requirement": "Describe relevant service experience, particularly with other municipalities.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "3. Relevant Experience: Please include information describing the service experience, particularly \nwith other municipalities.  Written references are preferred.  Include billing processes you \nhave with other municipalities."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R14",
+          "requirement": "Describe billing processes used with other municipalities.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "3. Relevant Experience: Please include information describing the service experience, particularly \nwith other municipalities.  Written references are preferred.  Include billing processes you \nhave with other municipalities."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R15",
+          "requirement": "Include a copy of the company business license.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "4. Company Information: This section should contain a copy of the company’s business license, \nproof of insurance and description of current company structure including the number of \nmanagers, drivers and customer service representatives."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R16",
+          "requirement": "Include proof of insurance.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "4. Company Information: This section should contain a copy of the company’s business license, \nproof of insurance and description of current company structure including the number of \nmanagers, drivers and customer service representatives."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R17",
+          "requirement": "Describe the current company structure, including counts of managers, drivers and customer service representatives.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "4. Company Information: This section should contain a copy of the company’s business license, \nproof of insurance and description of current company structure including the number of \nmanagers, drivers and customer service representatives."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R18",
+          "requirement": "Disclose any financial, business or other relationship with the County that may affect the contract outcome.",
+          "condition": "If such a relationship exists.",
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "5. Conflict of Interest Statement: The company shall disclose any financial, business or other \nrelationship with the County that may have impact upon the outcome of this contract."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R19",
+          "requirement": "Provide a proposed service schedule with daily, weekly and quarterly tasks.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "6. Work Schedule: Provide a realistic proposed service schedule designed to meet the County’s \nobjectives with daily, weekly and quarterly tasks."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R20",
+          "requirement": "Itemize current quarterly and/or monthly rates for weekly curbside service.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "7. Cost Proposal: The proposal shall include:  \na. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly \nrates for weekly curbside service, whether or not specially requested back door service \nis extra, projections for service costs through 2030 and any landfill delivery costs not \nincluded in monthly or quarterly fees."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R21",
+          "requirement": "State whether specially requested back-door service costs extra.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "7. Cost Proposal: The proposal shall include:  \na. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly \nrates for weekly curbside service, whether or not specially requested back door service \nis extra, projections for service costs through 2030 and any landfill delivery costs not \nincluded in monthly or quarterly fees."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R22",
+          "requirement": "Provide projected service costs through 2030.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "7. Cost Proposal: The proposal shall include:  \na. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly \nrates for weekly curbside service, whether or not specially requested back door service \nis extra, projections for service costs through 2030 and any landfill delivery costs not \nincluded in monthly or quarterly fees."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R23",
+          "requirement": "Itemize landfill delivery costs not included in monthly or quarterly fees.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "7. Cost Proposal: The proposal shall include:  \na. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly \nrates for weekly curbside service, whether or not specially requested back door service \nis extra, projections for service costs through 2030 and any landfill delivery costs not \nincluded in monthly or quarterly fees."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R24",
+          "requirement": "Describe current billing practices.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "b. Manner of Billing: Describe your current billing practices and how your company \nanticipates billing Decatur County customers."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P04-R25",
+          "requirement": "Describe how the company anticipates billing Decatur County customers.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "b7e44b03775b086286608154d1d2801ae267a4996e0ae846b674c4d169a47877",
+              "quote": "b. Manner of Billing: Describe your current billing practices and how your company \nanticipates billing Decatur County customers."
+            }
+          ]
+        }
+      ],
+      "approval": {
+        "reviewer": "Ibrahim Shittu",
+        "decision": "approved",
+        "basis": "Explicit user confirmation: yes; 25 page-4 labels."
+      }
+    },
+    {
+      "page_id": "4f25faa183fdc1f0fa797f20a370b6370b2531638c32929f83d6757e4f29fae3",
+      "page_number": 5,
+      "document_id": "decatur-county-ga-dc-2025-02-DC-2025-02-original",
+      "reviewed": true,
+      "text_verified": true,
+      "requirements": [
+        {
+          "gold_id": "DC-P05-R01",
+          "requirement": "Provide responses in a standard format with binding on the left edge.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "4f25faa183fdc1f0fa797f20a370b6370b2531638c32929f83d6757e4f29fae3",
+              "quote": "For ease of handling, all \nresponses are to be provided in a standard format with binding on the left side edge."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P05-R02",
+          "requirement": "Provide a title page showing the RFP subject.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "4f25faa183fdc1f0fa797f20a370b6370b2531638c32929f83d6757e4f29fae3",
+              "quote": "1. Title Page showing the request for proposals subject; the company’s name; the name, address \nand telephone number of the primary contact person; and the date of the proposal."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P05-R03",
+          "requirement": "Show the company name on the title page.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "4f25faa183fdc1f0fa797f20a370b6370b2531638c32929f83d6757e4f29fae3",
+              "quote": "1. Title Page showing the request for proposals subject; the company’s name; the name, address \nand telephone number of the primary contact person; and the date of the proposal."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P05-R04",
+          "requirement": "Show the primary contact person’s name on the title page.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "4f25faa183fdc1f0fa797f20a370b6370b2531638c32929f83d6757e4f29fae3",
+              "quote": "1. Title Page showing the request for proposals subject; the company’s name; the name, address \nand telephone number of the primary contact person; and the date of the proposal."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P05-R05",
+          "requirement": "Show the primary contact person’s address on the title page.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "4f25faa183fdc1f0fa797f20a370b6370b2531638c32929f83d6757e4f29fae3",
+              "quote": "1. Title Page showing the request for proposals subject; the company’s name; the name, address \nand telephone number of the primary contact person; and the date of the proposal."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P05-R06",
+          "requirement": "Show the primary contact person’s telephone number on the title page.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "4f25faa183fdc1f0fa797f20a370b6370b2531638c32929f83d6757e4f29fae3",
+              "quote": "1. Title Page showing the request for proposals subject; the company’s name; the name, address \nand telephone number of the primary contact person; and the date of the proposal."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P05-R07",
+          "requirement": "Show the proposal date on the title page.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "4f25faa183fdc1f0fa797f20a370b6370b2531638c32929f83d6757e4f29fae3",
+              "quote": "1. Title Page showing the request for proposals subject; the company’s name; the name, address \nand telephone number of the primary contact person; and the date of the proposal."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P05-R08",
+          "requirement": "Include a table of contents identifying submitted materials by section and page number.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "4f25faa183fdc1f0fa797f20a370b6370b2531638c32929f83d6757e4f29fae3",
+              "quote": "2. Table of contents identifying the materials submitted by section and page number."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P05-R09",
+          "requirement": "Arrange the detailed proposal in the order specified under Proposal Content.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "4f25faa183fdc1f0fa797f20a370b6370b2531638c32929f83d6757e4f29fae3",
+              "quote": "3. Detailed Proposal following the order set forth in the Proposal Content."
+            }
+          ]
+        }
+      ],
+      "approval": {
+        "reviewer": "Ibrahim Shittu",
+        "decision": "approved",
+        "basis": "Explicit user confirmation: yes; nine page-5 labels and exclusion of expected presentation attendance."
+      }
+    },
+    {
+      "page_id": "07b0c6f2eab582194004b35e1d1adcb9e2525af22f55e16eb7d5b79b2e0ba58a",
+      "page_number": 6,
+      "document_id": "decatur-county-ga-dc-2025-02-DC-2025-02-original",
+      "reviewed": true,
+      "text_verified": true,
+      "requirements": [
+        {
+          "gold_id": "DC-P06-R01",
+          "requirement": "Clearly designate proprietary information.",
+          "condition": "If claiming proprietary information in the proposal.",
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "07b0c6f2eab582194004b35e1d1adcb9e2525af22f55e16eb7d5b79b2e0ba58a",
+              "quote": "Any information that is proprietary must be clearly \ndesignated.  Marking the entire proposal as proprietary will be neither accepted nor honored."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P06-R02",
+          "requirement": "Do not mark the entire proposal as proprietary.",
+          "condition": "If claiming proprietary information in the proposal.",
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "07b0c6f2eab582194004b35e1d1adcb9e2525af22f55e16eb7d5b79b2e0ba58a",
+              "quote": "Any information that is proprietary must be clearly \ndesignated.  Marking the entire proposal as proprietary will be neither accepted nor honored."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P06-R03",
+          "requirement": "Certify that the company, its officers, employees and agents presently have no interest that conflicts with the requested services.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "07b0c6f2eab582194004b35e1d1adcb9e2525af22f55e16eb7d5b79b2e0ba58a",
+              "quote": "By submitting a proposal, the sanitation company covenants that the company, its officers, employees \nand/or agents presently have no interest, and shall not acquire any interest, direct or indirect,"
+            },
+            {
+              "page_id": "ce05b230fb24d81dcd92e1bcad9f6c4bca9bffccbd4017a5816c713a01bdb2bc",
+              "quote": "financial or otherwise, which would conflict in any manner or degree with the performance of the \nservices requested herein by the County."
+            }
+          ]
+        }
+      ],
+      "approval": {
+        "reviewer": "Ibrahim Shittu",
+        "decision": "approved",
+        "basis": "Explicit user confirmation: yes; three page-6 labels and stated exclusions."
+      }
+    },
+    {
+      "page_id": "ce05b230fb24d81dcd92e1bcad9f6c4bca9bffccbd4017a5816c713a01bdb2bc",
+      "page_number": 7,
+      "document_id": "decatur-county-ga-dc-2025-02-DC-2025-02-original",
+      "reviewed": true,
+      "text_verified": true,
+      "requirements": [
+        {
+          "gold_id": "DC-P07-R01",
+          "requirement": "Certify that the organization, officers, employees and agents are not parties to collusive action or fraud.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "ce05b230fb24d81dcd92e1bcad9f6c4bca9bffccbd4017a5816c713a01bdb2bc",
+              "quote": "Each company certifies that it’s organization, officers, employees and/or agents are not a party to any \ncollusive action or fraud."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P07-R02",
+          "requirement": "Certify that the organization, officers and agents have not offered kickbacks or inducements to other bidding companies, suppliers, manufacturers or subcontractors in connection with the proposal.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "ce05b230fb24d81dcd92e1bcad9f6c4bca9bffccbd4017a5816c713a01bdb2bc",
+              "quote": "The company certifies that its organization, officers and/or agents have not \noffered or received any kickbacks or inducements from any other bidding company, supplier, \nmanufacturer, or subcontractor in connection with the proposal"
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P07-R03",
+          "requirement": "Certify that the organization, officers and agents have not received kickbacks or inducements from other bidding companies, suppliers, manufacturers or subcontractors in connection with the proposal.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "ce05b230fb24d81dcd92e1bcad9f6c4bca9bffccbd4017a5816c713a01bdb2bc",
+              "quote": "The company certifies that its organization, officers and/or agents have not \noffered or received any kickbacks or inducements from any other bidding company, supplier, \nmanufacturer, or subcontractor in connection with the proposal"
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P07-R04",
+          "requirement": "Certify that the company, its officers, employees and agents have not conferred payment, loans, subscriptions, advances, deposits, services or anything of more than nominal value on a public employee responsible for this procurement.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "ce05b230fb24d81dcd92e1bcad9f6c4bca9bffccbd4017a5816c713a01bdb2bc",
+              "quote": "and that the company, its officers, \nemployees and/or agents have not conferred on any public employee having official responsibility for \nthis procurement transaction any payment, loan, subscription, advance, deposit of money, services or \nanything of more than nominal value."
+            }
+          ]
+        },
+        {
+          "gold_id": "DC-P07-R05",
+          "requirement": "Avoid submitting more than one bid from the same individual or organization under the same or different names; such bids may be rejected.",
+          "condition": null,
+          "deadline_text": null,
+          "evidence": [
+            {
+              "page_id": "ce05b230fb24d81dcd92e1bcad9f6c4bca9bffccbd4017a5816c713a01bdb2bc",
+              "quote": "More than one bid from an individual, company, \npartnership, corporation or association under the same or different names may be rejected."
+            }
+          ]
+        }
+      ],
+      "approval": {
+        "reviewer": "Ibrahim Shittu",
+        "decision": "approved",
+        "basis": "Explicit user confirmation: yes; five page-7 labels, corrected multiple-bid wording and disclosed ambiguity exclusion."
+      }
+    }
+  ],
+  "annotation_method": "Assistant-aided draft, reviewed and approved page by page by Ibrahim Shittu in chat. No evaluated-model predictions used. PDF visual verification remains separately tracked.",
+  "scope_note": "Explicit bidder submission/eligibility obligations; exclude service scope, agency actions, permissions, recommendations and precedence rules. Include should only if tied to rejection.",
+  "annotation_notes": {
+    "1": "Split sealing, labels and copy types into separate obligations. Address comes from delivery block, not the letterhead.",
+    "2": "Excluded generic responsiveness as non-atomic; service scope and agency actions excluded. Proposal cost responsibility included. Exceptions are conditional.",
+    "3": "Excluded service scope and the County’s internal distribution list. Email channel and written-request wording retained. Same action repeated on other pages is independently labeled per page, not twice within this page.",
+    "4": "List items are mandatory under “information shall be included”, including Company Information despite its local “should”. Written references are only preferred and excluded. General clear/concise quality language excluded as non-checkable.",
+    "5": "Shortlisted presentation uses “It is expected”; excluded as expectation rather than explicit obligation. No mandatory-attendance rule invented.",
+    "6": "Frozen scope covers submission/eligibility, not post-award performance. Excluded contract execution and ongoing insurance maintenance. Current conflict certification begins here and cites page 7. Future acquisition/employment restrictions excluded.",
+    "7": "Excluded post-award nondiscrimination, affirmative action, record retention/audit and subcontractor employment restrictions. Garbled sentence about County officers’ financial interests is retained as an ambiguity below, not silently rewritten. Multiple-bid rejection language treated as bidder restriction."
+  },
+  "ambiguities": [
+    {
+      "page": 7,
+      "issue": "Sentence beginning “The company certifies that to the best of their knowledge” is grammatically malformed. Proposed exclusion from primary atomic labels pending human interpretation. Do not treat these draft labels as complete until reviewed.",
+      "decision": "Human-approved exclusion from primary scoring. Predictions about this ambiguous sentence require separate adjudication, not automatic false-positive assignment. Do not exclude predictions containing additional unsupported claims."
+    },
+    {
+      "page": 6,
+      "issue": "Submission/eligibility scope excludes selected-contractor performance duties. Confirm this boundary before approval; keep model outputs on those duties visible as out-of-scope errors under this protocol.",
+      "decision": "Submission/eligibility scope confirmed by human review of pages 6 and 7."
+    }
+  ],
+  "review_changes": [
+    {
+      "page": 2,
+      "removed_gold_id": "DC-P02-R07",
+      "reason": "Contract-stage confirmation outside submission/eligibility scope. Source wording retained in original draft.",
+      "human_approved": true
+    },
+    {
+      "page": 7,
+      "gold_id": "DC-P07-R05",
+      "reason": "Preserve may-be-rejected wording rather than inventing an absolute prohibition.",
+      "human_approved": true
+    }
+  ]
+}

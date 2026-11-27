@@ -1,474 +1,143 @@
 # Georgia Bid Readiness
 
-An individual CS 7050 project by Ibrahim Shittu  
-Kennesaw State University
+An individual CS 7050 project by Ibrahim Shittu at Kennesaw State University.
 
-## What this project does
+This prototype turns procurement PDFs into candidate requirements, retains their source evidence, and lets a reviewer approve, edit, reject, or split items before exporting a checklist. It combines a PostgreSQL warehouse, dbt reporting, a rules baseline, Qwen extraction, and a Streamlit interface.
 
-Georgia Bid Readiness helps small businesses understand what a Georgia
-government service solicitation requires.
+**Status:** the workflow is implemented. Extraction is not complete enough for unattended use. The application does not determine eligibility or guarantee a complete bid checklist.
 
-The system collects solicitation documents and amendments, extracts their
-contents, organizes the information in a warehouse, and presents a checklist
-with supporting quotations and page references.
+## Final evaluation
 
-It helps answer:
+One previously unused Decatur County solicitation (DC-2025-02), seven pages, and 65 approved page-level atomic requirements. Original RFP only; amendment completeness was not established.
 
-- What must I do before submitting?
-- What documents must I include?
-- When and how must I submit?
-- Which requirements apply only if I win?
-- What changed in the amendments?
-- What information is missing or unclear?
+| Method | Matched requirements | Precision | Recall | F1 |
+|---|---:|---:|---:|---:|
+| Rules: action matching | 12 / 65 | 50.0% | 18.5% | 27.0% |
+| Qwen: action matching | 14 / 65 | 70.0% | 21.5% | 32.9% |
+| Qwen: evidence-supported matching | 7 / 65 | 35.0% | 10.8% | 16.5% |
 
-The application supports human review. It does not guarantee eligibility,
-compliance, or a contract award.
+Rules produced 24 paragraph outputs. Qwen produced 20 usable outputs from four valid responses; three responses failed validation. One output can match at most one atomic label, even if it bundles several obligations. The rules evidence-supported scores equal their action scores. These are small-case results, not evidence of broad reliability or measured time savings.
 
-## Example
+- [Final report](reports/final/Georgia_Bid_Readiness_Final_Report.pdf)
+- [Approved scoring and individual decisions](results/final_evaluation/scoring_approved.json)
+- [Readable scoring report](results/final_evaluation/Final_Evaluation_Results.html) (download and open locally)
+- [Frozen inputs and raw predictions](results/final_evaluation/artifacts/)
+- [Review disclosure](results/final_evaluation/human_review_record.json)
 
-A solicitation might say:
+Scoring proposals were AI-assisted. Ibrahim and five others independently reviewed them, as confirmed by Ibrahim. Individual rating sheets were not collected in the project artifacts; inter-rater agreement was not measured.
 
-> Bidders must attend a mandatory site visit. Include a signed
-> acknowledgement of all addenda with the proposal. Only the awarded
-> contractor must provide proof of insurance before work begins.
+## What is implemented
 
-The application should separate those instructions:
+- PDF ingestion with checksums, document versions, repeat-load protection, and processing history.
+- Page extraction and text-quality flags for manual inspection.
+- PostgreSQL core tables and dbt dimensions, facts, and reporting marts.
+- Rules extraction and a fixed Qwen2.5-3B-Instruct batch workflow.
+- Source-linked review, history preservation, splitting, and CSV checklist export.
+- Tests covering source identity, rollback, repeated imports, validation, and review behavior.
 
-| Requirement | Stage |
-|---|---|
-| Attend the mandatory site visit | Before submission |
-| Include signed addenda acknowledgement | At submission |
-| Provide insurance before work starts | After award |
+The app starts at `app/ai_app.py`. Older app files and notebooks are retained as development history. Follow the current entry point rather than running every notebook in order.
 
-Each checklist item must point to its supporting document, page, and quotation.
+## Run in the existing school environment
 
-This example is illustrative, not a quotation from our collected documents.
+From the project root, with the existing PostgreSQL server running:
 
-## Why this project matters
-
-Bid instructions can be spread across an original solicitation, attachments,
-and multiple amendments. A business may miss a required form, confuse an
-opening date with a submission deadline, or apply an after-award requirement
-too early.
-
-This project brings those documents together and makes their requirements
-easier to inspect and verify.
-
-## Our approach
-
-We are building the data engineering foundation on CPU first.
-
-```text
-Source pages and PDFs
-        |
-        v
-Download and register documents
-        |
-        v
-Preserve original files and versions
-        |
-        v
-Extract text by page
-        |
-        +----> OCR when needed
-        |
-        v
-Clean and validate records
-        |
-        v
-Load the warehouse
-        |
-        v
-Display documents and reviewed examples
-        |
-        v
-Add and evaluate model extraction
-        |
-        v
-Display evidence-backed requirement checklists
+```bash
+.venv-de/bin/python scripts/check_review_workspace.py
 ```
 
-AI is one component of the project. The data pipeline, warehouse, provenance,
-quality checks, and dashboard must work before we scale model experiments.
+For the school Jupyter proxy:
 
-## Initial scope
-
-### Intended user
-
-A small service-business owner reviewing a government contract opportunity.
-
-### First complete case
-
-The Commerce janitorial solicitation and its amendments.
-
-We will verify the collected packet against the source listing before
-describing it as complete.
-
-### Initial development sources
-
-| Source | Pilot cases |
-|---|---|
-| City of Commerce | Janitorial, audit, and hotel-related solicitations |
-| City of Tucker | Call-center solicitation |
-| City of Richmond Hill | Debris-related solicitation |
-
-Source pages:
-
-- [Commerce bid opportunities](https://www.commercega.gov/business/bid-opportunities)
-- [Tucker RFP 2025-007](https://www.tuckerga.gov/rfp/rfp-2025-007/)
-- [Richmond Hill bid listing](https://www.richmondhill-ga.gov/bids.aspx?bidID=61)
-
-These are collection sources, not ready-made labeled training datasets.
-We will create reviewed requirement annotations from selected documents.
-
-The pilot cases are development material. They will not serve as an
-independent final test set after we use them to improve the system.
-
-## What the first version will include
-
-- Document collection from reviewed source URLs.
-- Original PDF preservation.
-- Duplicate detection using file hashes.
-- Document version and amendment tracking.
-- Page-level text extraction.
-- OCR for pages that need it.
-- Data-quality checks and processing logs.
-- A relational warehouse and analytical queries.
-- A Streamlit interface for browsing documents and requirements.
-- Supporting evidence for every displayed requirement.
-- Prompting experiments with saved results and GPU receipts.
-
-During the CPU phase, requirement records will be manually reviewed examples,
-clearly identified as human annotations.
-
-## Outside the first version
-
-- Statewide automated crawling.
-- Automatic bid submission.
-- Automatic proposal writing.
-- Legal advice.
-- Contract-award prediction.
-- Automatic certification that a business qualifies.
-- A continuously available GPU inference service.
-
-LoRA fine-tuning is optional and depends on labeled data, time, and whether
-it can improve on the prompting baseline.
-
-## Important definitions
-
-| Term | Meaning |
-|---|---|
-| Solicitation | One government purchasing opportunity |
-| Document version | One observed version of a source file |
-| Amendment | A document changing or clarifying a solicitation |
-| Packet | The original solicitation and associated documents collected for it |
-| Requirement | An explicitly stated action, document, or condition |
-| Evidence | The quotation and page supporting a requirement |
-| Processing run | One recorded execution of a pipeline stage |
-| Human annotation | A requirement reviewed and recorded manually |
-| Model prediction | A requirement extracted by an AI experiment |
-
-Human annotations and model predictions must remain distinguishable.
-
-## Requirement categories
-
-Categories describe what a requirement concerns:
-
-- Submission method and deadline.
-- Mandatory meeting or site visit.
-- Required forms and attachments.
-- Addenda acknowledgement.
-- Insurance, licensing, or certifications.
-- Bonds or other financial requirements.
-- Contractor obligations after award.
-
-## Requirement stages
-
-Stages describe when a requirement applies:
-
-| Stage | Example |
-|---|---|
-| Before submission | Attend a mandatory site visit |
-| At submission | Include a signed form |
-| After award | Provide insurance before work begins |
-| Needs clarification | Documents give conflicting deadlines |
-
-Preserve conditions such as “awarded contractor only.”
-
-Keep submission deadlines, meeting dates, and bid-opening dates separate.
-Do not silently resolve contradictory information.
-
-## Project structure
-
-Some folders below are planned additions to the initial structure.
-
-```text
-georgia-bid-readiness/
-├── README.md
-├── configs/
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── labels/
-├── notebooks/
-├── src/
-│   ├── ingestion/
-│   ├── extraction/
-│   ├── transformation/
-│   └── evaluation/
-├── warehouse/
-│   ├── ddl/
-│   ├── models/
-│   └── tests/
-├── app/
-├── experiments/
-│   ├── runs/
-│   └── receipts/
-└── reports/
+```bash
+GBR_BASE="${JUPYTERHUB_SERVICE_PREFIX%/}/proxy/absolute/8501"
+.venv-dashboard/bin/python -m streamlit run app/ai_app.py \
+  --server.address 127.0.0.1 --server.port 8501 \
+  --server.headless true --server.baseUrlPath "$GBR_BASE"
 ```
 
-| Folder | Purpose |
-|---|---|
-| `configs/` | Paths and non-secret settings |
-| `data/raw/` | Preserved original source files |
-| `data/processed/` | Extracted text and transformed records |
-| `data/labels/` | Reviewed annotations and dataset splits |
-| `notebooks/` | Exploration and experiments |
-| `src/` | Reusable pipeline code |
-| `warehouse/` | Database definitions, transformations, and tests |
-| `app/` | Streamlit application |
-| `experiments/runs/` | Settings, predictions, timings, and results |
-| `experiments/receipts/` | Copies of course GPU receipts |
-| `reports/` | Scope, diagrams, findings, and final report |
+Open your school Jupyter host followed by that base path and a trailing slash. Do not open the remote machine's `127.0.0.1` URL on your laptop.
 
-Never store passwords or access tokens in committed configuration files.
+For a local environment with PostgreSQL configured, omit `--server.baseUrlPath` and use the local Streamlit URL. Connection settings use `PGHOST`, `PGPORT`, `PGUSER`, `PGDATABASE`, and libpq authentication (`PGPASSWORD` or `.pgpass`). The historical `GBR_DATABASE_URL` example is not the connector used by the current service.
 
-## Planned tools
+## Environments and setup
 
-| Task | Tool |
-|---|---|
-| Pipeline development | Python |
-| Version control | Git |
-| PDF text extraction | pypdf |
-| OCR | Tesseract and optionally OCRmyPDF |
-| Warehouse | PostgreSQL |
-| Transformations and data tests | SQL and dbt Core |
-| Interface | Streamlit |
-| Model experiments | PyTorch and Transformers |
-| Model quantization | bitsandbytes |
-| Optional LoRA | PEFT |
-| GPU run tracking | Professor-provided `cs7050_receipt.py` |
+Use separate environments to avoid the NumPy/Arrow conflicts encountered during development:
 
-Verify persistent PostgreSQL support in the school CPU environment before
-choosing its hosting location. Local PostgreSQL is an alternative.
-
-## CPU and GPU responsibilities
-
-| CPU work | GPU work |
-|---|---|
-| Collect and register PDFs | Model inference experiments |
-| Extract text and run OCR | Optional LoRA training |
-| Clean and validate records | Model performance measurements |
-| Build and query the warehouse | |
-| Prepare and review annotations | |
-| Calculate evaluation metrics | |
-| Run the dashboard with saved results | |
-| Prepare reports and charts | |
-
-We can develop in the school environment and keep local backups.
-Matching folder structures do not automatically synchronize their contents.
-
-## Data engineering rules
-
-1. Preserve original source files.
-2. Record source URL, retrieval time, filename, file hash, and storage path.
-3. Link every page to its document version.
-4. Link originals and amendments to their solicitation.
-5. Reprocessing unchanged data must not create duplicate records.
-6. Preserve previous versions when source contents change.
-7. Record failures and allow targeted retries.
-8. Flag incomplete packets and conflicting information.
-9. Keep raw text separate from cleaned text.
-10. Keep human labels separate from model predictions.
-
-## Warehouse design principles
-
-Define what one row represents before creating each table.
-
-Examples:
-
-- One document-version row represents one observed version of a file.
-- One page row represents one page of a document version.
-- One requirement-extraction row represents one candidate requirement
-  produced by one experiment.
-- Evidence records connect requirements to supporting pages.
-
-Planned source tables include solicitations, document versions, pages,
-and pipeline runs.
-
-The analytical model will support reporting by agency, solicitation,
-document, date, requirement category, and model run.
-
-## Project lifecycle
-
-| Phase | Work | Main output |
+| Environment | Dependency record | Purpose |
 |---|---|---|
-| 1 | Define scope and success criteria | Scope and acceptance checklist |
-| 2 | Establish folders, configuration, and backups | Reproducible workspace |
-| 3 | Collect and register documents | Raw files and source manifest |
-| 4 | Extract text and assess quality | Page-level text and quality flags |
-| 5 | Build the warehouse | Schema and repeatable loads |
-| 6 | Handle amendments and quality checks | Relationships and issue records |
-| 7 | Build the initial interface | CPU dashboard |
-| 8 | Create reviewed labels and fixed splits | Evaluation dataset |
-| 9 | Compare prompting approaches | Predictions, metrics, and receipts |
-| 10 | Assess optional LoRA | Fine-tuning comparison if justified |
-| 11 | Integrate model results | Evidence-backed checklist |
-| 12 | Complete report and demonstration | Final project and portfolio |
+| CPU / warehouse | `requirements-de.txt`, plus `pypdf==6.21.0` | dbt, review scripts, upload support |
+| Dashboard | `requirements-dashboard.txt` | Recorded working Streamlit environment |
+| GPU | [GPU environment record](docs/GPU_ENVIRONMENT.md) | Pinned Qwen inference |
 
-## Evaluation plan
+These are the project's recorded environments, not a claim that every operating system has been tested. The school PostgreSQL installation is separate from Python. Do not rerun initial database creation on an existing project database.
 
-Begin with 30–50 manually reviewed passages to refine annotation rules.
+For a new database, the schema sequence is `warehouse/ddl/001_core_schema.sql`, then the scripts `apply_requirement_schema.py`, `apply_canonical_schema.py`, `apply_de_completion_schema.py`, and `apply_split_closeout_schema.py`. The migration scripts validate checksums; do not edit applied migrations. See the existing setup notebooks and docs for source ingestion and reviewed-data loading. The original operational database and school-specific approval packages are not distributed as a ready-to-run demo database.
 
-A later planning target is approximately 200–300 passages across around
-30 solicitations, subject to availability and annotation effort.
-This is a target, not a completed dataset.
+## Inspect the final experiment without GPU or PostgreSQL
 
-Split data by solicitation. An original document and all its amendments
-must remain in the same split.
-
-- Training data: examples used for optional model training.
-- Development data: examples used to improve prompts and choose settings.
-- Test data: examples reserved for final evaluation.
-
-Include fully reviewed packets so we can measure missed requirements.
-
-Compare:
-
-1. Rules-based extraction.
-2. Basic prompting.
-3. Improved prompting with examples and a defined output structure.
-4. Optional LoRA, if justified.
-
-Measure:
-
-- Requirement precision and recall.
-- Stage accuracy.
-- Deadline accuracy.
-- Whether evidence supports the extracted claim.
-- Output-format validity.
-- Generation time.
-- GPU memory usage.
-
-Valid JSON alone does not mean an extraction is correct.
-
-## GPU experiment receipts
-
-Wrap each GPU experiment with the professor’s recorder.
-
-```python
-from cs7050_receipt import record_run
-
-with record_run(
-    "experiment-label",
-    netid="ishittu1",
-    notes="Model, settings, and purpose",
-) as run_id:
-    # Actual GPU inference or training goes here.
-    pass
+```bash
+python scripts/verify_submission_results.py
 ```
 
-The placeholder above is not an experiment by itself.
+This verifies the published artifact checksums and reports the approved metrics. It does not rerun the model or independently replace semantic review. The final inference script deliberately refuses to overwrite an existing run. Source inputs, frozen code references, model revision, settings, and raw outputs are retained in `results/final_evaluation` and `final_eval_kit`.
 
-The recorder attempts to save receipts under:
+## Tests
+
+The additional CPU workflow runs these tests without a GPU or database:
+
+```bash
+python -m pytest tests/test_ai_phase2_preparation.py \
+  tests/test_development_passages.py tests/test_development_sections_v2.py \
+  tests/test_rules_baseline_v1.py -q
+```
+
+Existing GitHub workflows exercise warehouse and review integration using disposable PostgreSQL services. Database tests require `GBR_RUN_DB_TESTS=1`; run them on a test database, not your only copy of the project database. Some Streamlit tests skip when their dependencies are unavailable. Check actual workflow results rather than treating a skipped test as a pass.
+
+## Repository structure
 
 ```text
-/home/shared/cs7050/receipts/ishittu1/
+app/                  Current Streamlit app and earlier entry points
+src/                  Ingestion, extraction, transformation
+scripts/              Pipeline, migrations, model runner, verification
+warehouse/            SQL migrations and data-quality checks
+dbt_gbr/              Dimensions, facts, marts, dbt tests
+tests/                Synthetic tests and fixtures
+notebooks/            Development and setup history; saved outputs cleared
+final_eval_kit/        Frozen preparation code and references
+final_inference_kit/   Final inference orchestration
+results/final_evaluation/  Approved scores and preserved final artifacts
+reports/final/        Final project report
 ```
 
-Its fallback is:
+## Limits and changes from the proposal
 
-```text
-~/.cs7050/receipts/ishittu1/
-```
+The verified development/pilot corpus contains two Commerce solicitations, 15 PDFs, and 47 pages; the final Decatur document is separate. The proposed 30-solicitation target was not reached. Automatic OCR, evaluated obligation-stage classification, and automatic conflict/change detection were not completed. Document history and reviewed amendment relationships exist. LoRA was optional and was not attempted. The planned model changed to Qwen2.5-3B. The report explains these changes.
 
-Use the printed `saved` path to locate the actual file.
+Review can correct a visible candidate but cannot reveal a missed requirement without reading the source. No claim is made about automatic eligibility, guaranteed completeness, or proven time savings.
 
-Copy receipts into `experiments/receipts/` and save the same run ID with
-predictions and evaluation results. Include receipt summaries in the
-final report appendix.
+## Sources and access
 
-Keep failed-run receipts too. Do not prolong experiments to satisfy a
-minimum duration.
+- [City of Commerce bid opportunities](https://www.commercega.gov/business/bid-opportunities)
+- [Decatur County source PDF](https://www.decaturcountyga.gov/wp-content/uploads/2025/11/Residential-Garbage-Sx-RFP.pdf)
+- [Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct), revision `aa8e72537993ba99e69dfaafa59ed015b17504d1`
 
-## Current starting point
+Public-source document excerpts are preserved for evaluation. No new license for third-party documents or model weights is asserted. Credentials, model weights, virtual environments, database storage, and database backups are excluded. Earlier experiments remain in the author's backup rather than being deleted by repository cleanup.
 
-As of October 16, 2026:
+## Installer notebooks
 
-- The proposal has been accepted.
-- School CPU and GPU access are available.
-- The initial project folders have been created.
-- Basic GPU and NF4 computation tests passed.
-- A small model completed a synthetic extraction test.
-- The synthetic extraction was inaccurate and slow.
-- GPU receipt recording worked.
-- We are now prioritizing the CPU data engineering foundation.
+Root-level `install_*.ipynb` files are historical package installers. They require their original ZIP packages and are not the normal entry point after cloning this repository. Use the setup guidance above and `app/ai_app.py`. Numbered notebooks preserve the development sequence.
 
-The synthetic test confirms execution, not model readiness.
-
-Successful execution receipt:
-
-```text
-Run ID: d6df4636d5cf
-Model: Qwen/Qwen2.5-1.5B-Instruct
-Generation time: 414.48 seconds
-Peak PyTorch allocated GPU memory: 1.648 GiB
-```
-
-The model omitted requirements, assigned an incorrect deadline, provided
-mismatched evidence, and failed the requested output format.
-
-Retain this as a development smoke test, not independent accuracy evidence.
-
-## Completion checklist
-
-- [ ] Unchanged files can be reprocessed without duplicate document versions.
-- [ ] Changed files preserve earlier versions.
-- [ ] Every extracted page links to its source document.
-- [ ] Failed and low-quality extraction is visible.
-- [ ] Amendments link to the correct solicitation.
-- [ ] Conflicts are preserved for review.
-- [ ] Every displayed requirement has evidence and a recorded origin.
-- [ ] One complete packet works end to end in the dashboard.
-- [ ] A local backup can restore essential project data.
-- [ ] Final evaluation uses fixed, separate test solicitations.
-- [ ] GPU results link to their receipts.
-- [ ] The report explains findings, errors, and limitations.
-
-## Effort budget
-
-The course-sized core assumes a deliberately small corpus.
-
-| Workstream | Estimated hours |
-|---|---:|
-| Scope, setup, and backups | 3 |
-| Ingestion and text extraction | 7 |
-| Warehouse, transformations, and quality | 8 |
-| Initial labels and evaluation design | 7 |
-| Prompting experiments and evaluation | 6 |
-| Streamlit integration | 4 |
-| Report and demonstration | 5 |
-| Total | 40 |
-
-Broader collection, expanded annotations, interface improvements, and LoRA
-may add 20–40 hours or more.
-
-Complete the core before committing to extensions.
-
-## Immediate next step
-
-Establish the CPU workspace, configuration, and backups.
-
-Then inventory the existing pilot documents and build a source manifest.
-Validate ingestion and repeat processing on one complete solicitation
-packet before expanding the dataset.
+| Notebook | Purpose |
+|---|---|
+| `install_ai_experiments.ipynb` | Historical package installer |
+| `install_rules_baseline.ipynb` | Historical package installer |
+| `install_warehouse_closeout.ipynb` | Historical package installer |
+| `install_warehouse_pipeline.ipynb` | Historical package installer |
+| `install_llm_integration.ipynb` | Historical package installer |
+| `install_pdf_upload_workflow.ipynb` | Historical package installer |
+| `install_passage_preparation.ipynb` | Historical package installer |
+| `install_review_workspace.ipynb` | Historical package installer |
+| `install_section_preparation.ipynb` | Historical package installer |
+| `notebooks/configure_github_actions.ipynb` | GitHub Actions setup |
+| `final_eval_kit/prepare_final_evaluation.ipynb` | Final evaluation preparation on CPU |
+| `final_eval_kit/USAGE.txt` | Final evaluation instructions |
+| `final_inference_kit/evaluate_frozen_packet.ipynb` | Final evaluation inference workflow |

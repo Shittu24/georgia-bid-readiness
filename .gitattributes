@@ -1,0 +1,6 @@
+
+
+# BEGIN GBR FROZEN BYTES
+# Preserve exact bytes: evaluation and migration checksums depend on them.
+* -text
+# END GBR FROZEN BYTES

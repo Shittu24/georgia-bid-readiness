@@ -44,3 +44,41 @@ checkpoints/
 dbt_gbr/target/
 dbt_gbr/logs/
 dbt_gbr/dbt_packages/
+
+
+# BEGIN GBR SUBMISSION CLEANUP
+.venv*/
+*.dump
+*.dump.*
+*.log
+*.pem
+*.key
+.coverage
+htmlcov/
+/github_cleanup_package/
+/github_submission_cleanup/
+/GitHub_Submission_Cleanup.zip
+/reports/github_cleanup/
+/reports/github_tracked_files.txt
+/reports/ai_phase2_start/
+/reports/candidate_review/
+/reports/de_closeout/
+/reports/de_runs/
+/reports/de_structure/
+/reports/environment/
+/reports/requirement_pilot/
+/reports/review_imports/
+/reports/review_workspace/
+/reports/upload_processing/
+/reports/requirement_loader_local_validation.json
+/reports/review_importer_local_validation.json
+/data/reviews/
+/decatur_approved_labels/
+# Historical working experiments stay on disk and in the author's backup.
+# Published final evidence is under results/final_evaluation/.
+/experiments/**
+!/experiments/receipts/
+!/experiments/receipts/.gitkeep
+!/experiments/runs/
+!/experiments/runs/.gitkeep
+# END GBR SUBMISSION CLEANUP

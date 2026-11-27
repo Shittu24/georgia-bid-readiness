@@ -1,0 +1,767 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Final evaluation — scoring review</title><style>body{font:17px/1.55 system-ui;max-width:1100px;margin:40px auto;padding:0 24px;color:#172536}h1,h2{line-height:1.2}table{border-collapse:collapse;width:100%}td,th{padding:10px;border:1px solid #ccd4de;text-align:left}article{border:1px solid #ccd4de;border-radius:8px;padding:18px;margin:18px 0}blockquote{background:#f1f4f7;margin:10px 0;padding:12px}small{color:#40536a}pre{white-space:pre-wrap;overflow-wrap:anywhere}.notice{padding:16px;background:#fff3ce}</style></head><body><h1>Georgia Bid Readiness: final evaluation review</h1><p class="notice">Scoring approved by Ibrahim Shittu, who reports that he and five others each reviewed the scoring independently. Assistant-proposed decisions were endorsed, including the five highlighted examples. Individual rating sheets were not collected in the project artifacts; inter-rater agreement was not measured. The original draft and frozen labels are preserved.</p>
+<p>One previously unused solicitation: Decatur County DC-2025-02, seven pages. Original RFP only; amendment completeness not established. No models rerun and no malformed responses repaired.</p><h2>Verified execution results</h2>
+<p>38 integrity/configuration checks passed. Qwen: 4/7 valid responses, 20 usable outputs, 0 output-budget truncations. Rules: 24 paragraph outputs. GPU generation: 252.02 seconds, including first-request overhead; model loading is not included in this sum.</p><p>Invalid responses: page 2 has empty evidence arrays; pages 5 and 6 have invalid JSON. These produce zero usable predictions and their missed labels remain in the recall denominator.</p><h2>Approved semantic results</h2><table><tr><th>Method / scoring</th><th>Matches / 65</th><th>Precision</th><th>Recall</th><th>F1</th></tr>
+<tr><td>rules — Action</td><td>12</td><td>50.0%</td><td>18.5%</td><td>27.0%</td></tr>
+<tr><td>rules — Evidence-supported atomic action</td><td>12</td><td>50.0%</td><td>18.5%</td><td>27.0%</td></tr>
+<tr><td>qwen — Action</td><td>14</td><td>70.0%</td><td>21.5%</td><td>32.9%</td></tr>
+<tr><td>qwen — Evidence-supported atomic action</td><td>7</td><td>35.0%</td><td>10.8%</td><td>16.5%</td></tr>
+</table><p>One output can match at most one atomic label, even when it bundles many obligations. Evidence-supported scoring checks the matched atomic obligation, not every additional claim in a compound output. Partial citation problems are explicitly noted below. Correct formatting and real line IDs do not establish correct or sufficient evidence.</p><p>These are small-case results, not proof of general reliability. Rules return large paragraphs, so the strict atomic metric penalizes bundling. There are no negative-label pages in this test. Stage/category accuracy is unsupported. Human edits are not counted as model predictions.</p><h2>Review record</h2><p>Approval was received in conversation. Scores and mappings are unchanged from the reviewed draft. This local report does not update the school database.</p>
+<h2>RULES: prediction decisions</h2>
+<article><h3>Page 1 · rules-c0c9da680ecb3046d2e1</h3><blockquote>Residential garbage service providers are solely responsible for ensuring proposals are received by the county on or before the submittal deadline.  Proposals must be received no later than 5 p.m. on December 10, 2025 at the address below:</blockquote><p><b>Approved match:</b> DC-P01-R01<br><b>Evidence supports matched action:</b> Yes</p><p>Receipt deadline; destination itself is not supplied.</p>
+<p><b>Approved label:</b> Ensure the County receives the proposal no later than 5 p.m. on December 10, 2025.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 1 : Residential garbage service providers are solely responsible for ensuring proposals are received by the </blockquote>
+<blockquote>Page 1 : county on or before the submittal deadline.  Proposals must be received no later than 5 p.m. on </blockquote>
+<blockquote>Page 1 : December 10, 2025 at the address below: </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 1 · rules-7860582337ed97c674c1</h3><blockquote>An original copy must be signed by a representative authorized to bind the company.  Proposals submitted by email are not acceptable and will not be considered.  The original signed submission with the name of the company and RFP title proposal is to be submitted in a sealed package with the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County” must be clearly marked on the outside of the packet.  The sealed package must include one original, seven copies and a USB Drive with a copy of the proposal saved.</blockquote><p><b>Approved match:</b> DC-P01-R03<br><b>Evidence supports matched action:</b> Yes</p><p>Compound paragraph; one match only for authorized signature.</p>
+<p><b>Approved label:</b> Have the original proposal signed by a representative authorized to bind the company.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 1 : An original copy must be signed by a representative authorized to bind the company.  Proposals </blockquote>
+<blockquote>Page 1 : submitted by email are not acceptable and will not be considered.  The original signed submission </blockquote>
+<blockquote>Page 1 : with the name of the company and RFP title proposal is to be submitted in a sealed package with </blockquote>
+<blockquote>Page 1 : the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of </blockquote>
+<blockquote>Page 1 : Decatur County” must be clearly marked on the outside of the packet.  The sealed package must </blockquote>
+<blockquote>Page 1 : include one original, seven copies and a USB Drive with a copy of the proposal saved. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 2 · rules-493aa6ea29a94f55ebdb</h3><blockquote>Proposals cannot be changed or withdrawn after the submittal deadline.  No handwritten notations or corrections will be allowed.  The responding company is solely responsible for all costs related to the preparation of the proposal.</blockquote><p><b>Approved match:</b> DC-P02-R01<br><b>Evidence supports matched action:</b> Yes</p><p>Compound paragraph; one match only for no changes after deadline.</p>
+<p><b>Approved label:</b> Do not change the proposal after the submission deadline.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 2 : Proposals cannot be changed or withdrawn after the submittal deadline.  No handwritten notations or </blockquote>
+<blockquote>Page 2 : corrections will be allowed.  The responding company is solely responsible for all costs related to the </blockquote>
+<blockquote>Page 2 : preparation of the proposal. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 2 · rules-7e7bf9feb46c3f6740a4</h3><blockquote>Proposals must be responsive to the County’s request.  The County shall determine the most responsive and qualified company providing the best service at the most reasonable cost.  Cost alone shall not be the determining factor.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Generic responsiveness and agency selection, not an atomic scoped obligation.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 2 : Proposals must be responsive to the County’s request.  The County shall determine the most </blockquote>
+<blockquote>Page 2 : responsive and qualified company providing the best service at the most reasonable cost.  Cost alone </blockquote>
+<blockquote>Page 2 : shall not be the determining factor.   </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 2 · rules-b8df23f3f403e68ad76d</h3><blockquote>Overview The County desires a high-quality, cost-effective residential garbage service for its citizens in the unincorporated areas of the county with no interruptions to service.  To achieve this, proposals must clearly offer the following mandatory services.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Service-scope introduction; no specific submission obligation.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 2 : Overview </blockquote>
+<blockquote>Page 2 : The County desires a high-quality, cost-effective residential garbage service for its citizens in the </blockquote>
+<blockquote>Page 2 : unincorporated areas of the county with no interruptions to service.  To achieve this, proposals must </blockquote>
+<blockquote>Page 2 : clearly offer the following mandatory services. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 3 · rules-a66b946ce8669a351e69</h3><blockquote>• Transport residential garbage to the Decatur County Landfill. • Customer service representative/liaison between the County and customers. • Adequate personnel, equipment, knowledge and expertise to adequately serve customers within the unincorporated areas of the county. • Vehicles and equipment that have an adequate cover to prevent the contents from falling or being blown from the vehicle or equipment while in transit. • Water tight bodies of all garbage collection vehicles that make it impossible for water or other fluids to escape. • All vehicles used for garbage collection shall be of the packer type. • All garbage collecting vehicles/equipment shall be washed and maintained in a sanitary condition.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Service performance is outside approved evaluation scope.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 3 : • Transport residential garbage to the Decatur County Landfill. </blockquote>
+<blockquote>Page 3 : • Customer service representative/liaison between the County and customers.   </blockquote>
+<blockquote>Page 3 : • Adequate personnel, equipment, knowledge and expertise to adequately serve customers </blockquote>
+<blockquote>Page 3 : within the unincorporated areas of the county.   </blockquote>
+<blockquote>Page 3 : • Vehicles and equipment that have an adequate cover to prevent the contents from falling or </blockquote>
+<blockquote>Page 3 : being blown from the vehicle or equipment while in transit. </blockquote>
+<blockquote>Page 3 : • Water tight bodies of all garbage collection vehicles that make it impossible for water or other </blockquote>
+<blockquote>Page 3 : fluids to escape. </blockquote>
+<blockquote>Page 3 : • All vehicles used for garbage collection shall be of the packer type. </blockquote>
+<blockquote>Page 3 : • All garbage collecting vehicles/equipment shall be washed and maintained in a sanitary </blockquote>
+<blockquote>Page 3 : condition.   </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 3 · rules-1468c0dfac2b13017bae</h3><blockquote>Eight (8) complete copies of the residential garbage collection service proposals in a hard copy form and a flash drive with the proposal.  Hard copies shall be distributed for review as follows:</blockquote><p><b>Approved match:</b> DC-P03-R01<br><b>Evidence supports matched action:</b> Yes</p><p>Eight hard copies plus flash drive; one atomic match.</p>
+<p><b>Approved label:</b> Provide eight complete hard copies of the proposal.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 3 : Eight (8) complete copies of the residential garbage collection service proposals in a hard copy form </blockquote>
+<blockquote>Page 3 : and a flash drive with the proposal.  Hard copies shall be distributed for review as follows: </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 3 · rules-fbab3f29bdc8377035ff</h3><blockquote>RFP Issued       November 10, 2025 Deadline for submitting questions by email   November 21, 2025 Deadline for response to written questions   November 25, 2025 Proposal submittal deadline     December 10, 2025 Anticipated award date     January 13, 2026</blockquote><p><b>Approved match:</b> DC-P03-R05<br><b>Evidence supports matched action:</b> Yes</p><p>Timetable includes email questions; one atomic match.</p>
+<p><b>Approved label:</b> Submit questions by email.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 3 : RFP Issued       November 10, 2025 </blockquote>
+<blockquote>Page 3 : Deadline for submitting questions by email   November 21, 2025 </blockquote>
+<blockquote>Page 3 : Deadline for response to written questions   November 25, 2025 </blockquote>
+<blockquote>Page 3 : Proposal submittal deadline     December 10, 2025 </blockquote>
+<blockquote>Page 3 : Anticipated award date     January 13, 2026 </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 3 · rules-81737d07abd163ae889f</h3><blockquote>Inquires concerning the Request for Proposals and the subject of the Request for Proposals must be made to:</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Contact destination missing from the extracted span.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 3 : Inquires concerning the Request for Proposals and the subject of the Request for Proposals must be </blockquote>
+<blockquote>Page 3 : made to: </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 4 · rules-c6ca8c17a4f25bc198db</h3><blockquote>Proposals submitted by email are not acceptable and will not be considered.  An original signed proposal is to be submitted in a sealed package with the name of the Company and RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County.”</blockquote><p><b>Approved match:</b> DC-P04-R01<br><b>Evidence supports matched action:</b> Yes</p><p>Compound packaging paragraph; one match for no email.</p>
+<p><b>Approved label:</b> Do not submit proposals by email.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 : Proposals submitted by email are not acceptable and will not be considered.  An original signed </blockquote>
+<blockquote>Page 4 : proposal is to be submitted in a sealed package with the name of the Company and RFP title </blockquote>
+<blockquote>Page 4 : “Residential Garbage Services for the Unincorporated Areas of Decatur County.” </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 4 · rules-c4e610e4853bd03b2cc6</h3><blockquote>The proposal shall be received by Decatur County by no later than 5 p.m. on December 10, 2025 in order for it to be considered.  The proposal should address the items listed below and sent to:</blockquote><p><b>Approved match:</b> DC-P04-R06<br><b>Evidence supports matched action:</b> Yes</p><p>Receipt deadline is explicit; delivery address absent.</p>
+<p><b>Approved label:</b> Ensure receipt by the County no later than 5 p.m. on December 10, 2025.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 : The proposal shall be received by Decatur County by no later than 5 p.m. on December 10, 2025 in </blockquote>
+<blockquote>Page 4 : order for it to be considered.  The proposal should address the items listed below and sent to: </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 4 · rules-d101266620d3cc174c36</h3><blockquote>The company shall be responsible for preparing an effective, clear and concise proposal.  The company shall submit one (1) original signed proposal and seven (7) copies.  The following information shall be included:</blockquote><p><b>Approved match:</b> DC-P04-R02<br><b>Evidence supports matched action:</b> Yes</p><p>Original signed copy and seven copies; one match for original.</p>
+<p><b>Approved label:</b> Submit one original signed proposal.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 : The company shall be responsible for preparing an effective, clear and concise proposal.  The </blockquote>
+<blockquote>Page 4 : company shall submit one (1) original signed proposal and seven (7) copies.  The following </blockquote>
+<blockquote>Page 4 : information shall be included: </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 4 · rules-d8a0a3d8ce1a04ac990e</h3><blockquote>1. Letter of Interest: Please include a letter expressing the company’s interest in being considered for the service.  Include a statement regarding the company’s availability and capability to dedicate time, personnel and resources to this service. 2. Understanding and Approach: Please include a statement demonstrating your understanding of the proposed service.  Describe your approach to achieving the service successfully, methodologies, technologies and processes you would employ. 3. Relevant Experience: Please include information describing the service experience, particularly with other municipalities.  Written references are preferred.  Include billing processes you have with other municipalities. 4. Company Information: This section should contain a copy of the company’s business license, proof of insurance and description of current company structure including the number of managers, drivers and customer service representatives. 5. Conflict of Interest Statement: The company shall disclose any financial, business or other relationship with the County that may have impact upon the outcome of this contract. 6. Work Schedule: Provide a realistic proposed service schedule designed to meet the County’s objectives with daily, weekly and quarterly tasks. 7. Cost Proposal: The proposal shall include: a. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly rates for weekly curbside service, whether or not specially requested back door service is extra, projections for service costs through 2030 and any landfill delivery costs not included in monthly or quarterly fees. b. Manner of Billing: Describe your current billing practices and how your company anticipates billing Decatur County customers.</blockquote><p><b>Approved match:</b> DC-P04-R09<br><b>Evidence supports matched action:</b> Yes</p><p>Large compound content list; one match for letter of interest.</p>
+<p><b>Approved label:</b> Include a letter expressing interest in being considered for the service.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 : 1. Letter of Interest: Please include a letter expressing the company’s interest in being considered </blockquote>
+<blockquote>Page 4 : for the service.  Include a statement regarding the company’s availability and capability to </blockquote>
+<blockquote>Page 4 : dedicate time, personnel and resources to this service. </blockquote>
+<blockquote>Page 4 : 2. Understanding and Approach: Please include a statement demonstrating your understanding </blockquote>
+<blockquote>Page 4 : of the proposed service.  Describe your approach to achieving the service successfully, </blockquote>
+<blockquote>Page 4 : methodologies, technologies and processes you would employ.   </blockquote>
+<blockquote>Page 4 : 3. Relevant Experience: Please include information describing the service experience, particularly </blockquote>
+<blockquote>Page 4 : with other municipalities.  Written references are preferred.  Include billing processes you </blockquote>
+<blockquote>Page 4 : have with other municipalities. </blockquote>
+<blockquote>Page 4 : 4. Company Information: This section should contain a copy of the company’s business license, </blockquote>
+<blockquote>Page 4 : proof of insurance and description of current company structure including the number of </blockquote>
+<blockquote>Page 4 : managers, drivers and customer service representatives.   </blockquote>
+<blockquote>Page 4 : 5. Conflict of Interest Statement: The company shall disclose any financial, business or other </blockquote>
+<blockquote>Page 4 : relationship with the County that may have impact upon the outcome of this contract. </blockquote>
+<blockquote>Page 4 : 6. Work Schedule: Provide a realistic proposed service schedule designed to meet the County’s </blockquote>
+<blockquote>Page 4 : objectives with daily, weekly and quarterly tasks.   </blockquote>
+<blockquote>Page 4 : 7. Cost Proposal: The proposal shall include:  </blockquote>
+<blockquote>Page 4 : a. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly </blockquote>
+<blockquote>Page 4 : rates for weekly curbside service, whether or not specially requested back door service </blockquote>
+<blockquote>Page 4 : is extra, projections for service costs through 2030 and any landfill delivery costs not </blockquote>
+<blockquote>Page 4 : included in monthly or quarterly fees. </blockquote>
+<blockquote>Page 4 : b. Manner of Billing: Describe your current billing practices and how your company </blockquote>
+<blockquote>Page 4 : anticipates billing Decatur County customers. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 5 · rules-713ae8a8143bba896e2c</h3><blockquote>To facilitate the review of responses, all responses are required to adhere to the following requirements with regard to their proposal.  The County strongly encourages respondents to ensure that RFP submissions are succinct and clearly organized.  If the proposal is not in the below format or does not include all of the listed items, it may be deemed non-responsive.  For ease of handling, all responses are to be provided in a standard format with binding on the left side edge.</blockquote><p><b>Approved match:</b> DC-P05-R01<br><b>Evidence supports matched action:</b> Yes</p><p>Standard format and left-edge binding are explicit.</p>
+<p><b>Approved label:</b> Provide responses in a standard format with binding on the left edge.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 5 : To facilitate the review of responses, all responses are required to adhere to the following </blockquote>
+<blockquote>Page 5 : requirements with regard to their proposal.  The County strongly encourages respondents to ensure </blockquote>
+<blockquote>Page 5 : that RFP submissions are succinct and clearly organized.  If the proposal is not in the below format or </blockquote>
+<blockquote>Page 5 : does not include all of the listed items, it may be deemed non-responsive.  For ease of handling, all </blockquote>
+<blockquote>Page 5 : responses are to be provided in a standard format with binding on the left side edge. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 5 · rules-e3627b3beb8f0ec97480</h3><blockquote>1. Reject all proposals. 2. Exercise discretion and apply its judgement with respect to any proposal submitted. 3. Select proposals which qualify on the following factors a. Understanding and approach b. Relevant experience c. Scope of Services d. Cost e. Responsibility</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Agency selection powers, not bidder obligation.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 5 : 1. Reject all proposals. </blockquote>
+<blockquote>Page 5 : 2. Exercise discretion and apply its judgement with respect to any proposal submitted. </blockquote>
+<blockquote>Page 5 : 3. Select proposals which qualify on the following factors </blockquote>
+<blockquote>Page 5 : a. Understanding and approach </blockquote>
+<blockquote>Page 5 : b. Relevant experience </blockquote>
+<blockquote>Page 5 : c. Scope of Services </blockquote>
+<blockquote>Page 5 : d. Cost </blockquote>
+<blockquote>Page 5 : e. Responsibility </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 5 · rules-59473d522b07bd2ee278</h3><blockquote>All interested parties are encouraged to submit proposals to the RFP .  Total cost will be taken into consideration, but the company’s capabilities, competence and capacity will be considered as well. The County reserves the right to choose the overall best response according to the County’s criteria. The County and its designated representatives shall be the sole judge of its own best interest, the proposal and the resulting negotiated agreement.  The County’s decision will be final.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Recommendation and agency selection policy.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 5 : All interested parties are encouraged to submit proposals to the RFP .  Total cost will be taken into </blockquote>
+<blockquote>Page 5 : consideration, but the company’s capabilities, competence and capacity will be considered as well.  </blockquote>
+<blockquote>Page 5 : The County reserves the right to choose the overall best response according to the County’s criteria.  </blockquote>
+<blockquote>Page 5 : The County and its designated representatives shall be the sole judge of its own best interest, the </blockquote>
+<blockquote>Page 5 : proposal and the resulting negotiated agreement.  The County’s decision will be final.   </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 6 · rules-52c6a6be8dffd884278d</h3><blockquote>The selected company shall be required to enter into a Professional Services Agreement approved by the County Administrator and Board of Commissioners.  The successful proposal and the terms and conditions stated in this RFP will be made part of the contract between the Decatur County Board of Commissioners and the sanitation company.  This RFP outlines the specifications and requirements, but not necessarily all the terms and conditions that will be incorporated into the final agreement between the Decatur County Board of Commissioners and the successful company.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Post-award contract obligations excluded by approved scope.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 6 : The selected company shall be required to enter into a Professional Services Agreement approved by </blockquote>
+<blockquote>Page 6 : the County Administrator and Board of Commissioners.  The successful proposal and the terms and </blockquote>
+<blockquote>Page 6 : conditions stated in this RFP will be made part of the contract between the Decatur County Board of </blockquote>
+<blockquote>Page 6 : Commissioners and the sanitation company.  This RFP outlines the specifications and requirements, </blockquote>
+<blockquote>Page 6 : but not necessarily all the terms and conditions that will be incorporated into the final agreement </blockquote>
+<blockquote>Page 6 : between the Decatur County Board of Commissioners and the successful company.   </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 6 · rules-b0eb3b2125152ae40e6d</h3><blockquote>The company shall disclose to the County and maintain coverage amounts of General Liability, Workers Compensation, Auto Liability and Pollution Liability in the amounts typical for sanitation service companies in the State of Georgia.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Ongoing insurance coverage excluded by approved scope.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 6 : The company shall disclose to the County and maintain coverage amounts of General Liability, </blockquote>
+<blockquote>Page 6 : Workers Compensation, Auto Liability and Pollution Liability in the amounts typical for sanitation </blockquote>
+<blockquote>Page 6 : service companies in the State of Georgia. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 6 · rules-857eda458d0ac65c9abb</h3><blockquote>All proposals submitted in response to this RFP become the property of the County.  Information in the proposal may be subject to review.  Any information that is proprietary must be clearly designated.  Marking the entire proposal as proprietary will be neither accepted nor honored. Proprietary information submitted in response to this RFP will be handled in accordance with the Georgia Open Records Act.</blockquote><p><b>Approved match:</b> DC-P06-R01<br><b>Evidence supports matched action:</b> Yes</p><p>Proprietary designation and no blanket marking; one match.</p>
+<p><b>Approved label:</b> Clearly designate proprietary information.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 6 : All proposals submitted in response to this RFP become the property of the County.  Information in </blockquote>
+<blockquote>Page 6 : the proposal may be subject to review.  Any information that is proprietary must be clearly </blockquote>
+<blockquote>Page 6 : designated.  Marking the entire proposal as proprietary will be neither accepted nor honored.  </blockquote>
+<blockquote>Page 6 : Proprietary information submitted in response to this RFP will be handled in accordance with the </blockquote>
+<blockquote>Page 6 : Georgia Open Records Act. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 6 · rules-cea72ac4fec8d2f6cf0b</h3><blockquote>By submitting a proposal, the sanitation company covenants that the company, its officers, employees and/or agents presently have no interest, and shall not acquire any interest, direct or indirect,</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Cross-page fragment lacks the essential conflicting-interest qualifier.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 6 : By submitting a proposal, the sanitation company covenants that the company, its officers, employees </blockquote>
+<blockquote>Page 6 : and/or agents presently have no interest, and shall not acquire any interest, direct or indirect, </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 7 · rules-c13daebe66fae3b34b3e</h3><blockquote>financial or otherwise, which would conflict in any manner or degree with the performance of the services requested herein by the County.  The company further covenants that, in the performance of any contract or agreement resulting from this RFP , no subcontractor or person having such an interest shall be employed.  The company certifies that to the best of their knowledge, no one has or will have any financial interest under any contract or agreement resulting from this RFP is an officer or employee with the County.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Continuation/post-award material plus ambiguous sentence; not solely the ambiguous sentence, so retained as unmatched.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 7 : financial or otherwise, which would conflict in any manner or degree with the performance of the </blockquote>
+<blockquote>Page 7 : services requested herein by the County.  The company further covenants that, in the performance of </blockquote>
+<blockquote>Page 7 : any contract or agreement resulting from this RFP , no subcontractor or person having such an interest </blockquote>
+<blockquote>Page 7 : shall be employed.  The company certifies that to the best of their knowledge, no one has or will have </blockquote>
+<blockquote>Page 7 : any financial interest under any contract or agreement resulting from this RFP is an officer or </blockquote>
+<blockquote>Page 7 : employee with the County. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 7 · rules-3cb45b561c9275440a36</h3><blockquote>Each company certifies that it’s organization, officers, employees and/or agents are not a party to any collusive action or fraud.  The company certifies that its organization, officers and/or agents have not offered or received any kickbacks or inducements from any other bidding company, supplier, manufacturer, or subcontractor in connection with the proposal and that the company, its officers, employees and/or agents have not conferred on any public employee having official responsibility for this procurement transaction any payment, loan, subscription, advance, deposit of money, services or anything of more than nominal value.  Any or all bids shall be rejected if there is any reason to believe collusion exists among the bidding companies.  More than one bid from an individual, company, partnership, corporation or association under the same or different names may be rejected. Reasonable grounds for believing that a bidding company has an interest in more than one proposal for the work being proposed may result in rejection of all bids in which the bidding company is believed to have interest.</blockquote><p><b>Approved match:</b> DC-P07-R01<br><b>Evidence supports matched action:</b> Yes</p><p>Compound certifications; one match for no collusion/fraud.</p>
+<p><b>Approved label:</b> Certify that the organization, officers, employees and agents are not parties to collusive action or fraud.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 7 : Each company certifies that it’s organization, officers, employees and/or agents are not a party to any </blockquote>
+<blockquote>Page 7 : collusive action or fraud.  The company certifies that its organization, officers and/or agents have not </blockquote>
+<blockquote>Page 7 : offered or received any kickbacks or inducements from any other bidding company, supplier, </blockquote>
+<blockquote>Page 7 : manufacturer, or subcontractor in connection with the proposal and that the company, its officers, </blockquote>
+<blockquote>Page 7 : employees and/or agents have not conferred on any public employee having official responsibility for </blockquote>
+<blockquote>Page 7 : this procurement transaction any payment, loan, subscription, advance, deposit of money, services or </blockquote>
+<blockquote>Page 7 : anything of more than nominal value.  Any or all bids shall be rejected if there is any reason to believe </blockquote>
+<blockquote>Page 7 : collusion exists among the bidding companies.  More than one bid from an individual, company, </blockquote>
+<blockquote>Page 7 : partnership, corporation or association under the same or different names may be rejected.  </blockquote>
+<blockquote>Page 7 : Reasonable grounds for believing that a bidding company has an interest in more than one proposal </blockquote>
+<blockquote>Page 7 : for the work being proposed may result in rejection of all bids in which the bidding company is </blockquote>
+<blockquote>Page 7 : believed to have interest. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 7 · rules-83bb95ad03a9677f7845</h3><blockquote>The selected company shall not discriminate against any employee or applicant for employment because of race, creed, color or national origin.  The company shall take affirmative action to ensure that all employees and applicants for employment shall take affirmative action to ensure that all employees and applicants for employment shall be treated with equality in all aspects of employment processes including, but not limited to hiring, transfer, promotion, training, compensation and termination, regardless of their race, creed, color, sex, national origin, age or physical handicap.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Post-award employment obligations excluded.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 7 : The selected company shall not discriminate against any employee or applicant for employment </blockquote>
+<blockquote>Page 7 : because of race, creed, color or national origin.  The company shall take affirmative action to ensure </blockquote>
+<blockquote>Page 7 : that all employees and applicants for employment shall take affirmative action to ensure that all </blockquote>
+<blockquote>Page 7 : employees and applicants for employment shall be treated with equality in all aspects of employment </blockquote>
+<blockquote>Page 7 : processes including, but not limited to hiring, transfer, promotion, training, compensation and </blockquote>
+<blockquote>Page 7 : termination, regardless of their race, creed, color, sex, national origin, age or physical handicap. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 7 · rules-5fede229e87a6d6f4c9e</h3><blockquote>The selected sanitation company shall maintain such financial records and other records as may be prescribed by the County or applicable federal and state laws, rules and regulations.  These records shall be made available during the term of the contract or service agreement and the subsequent service period for examination, transcription and audit by the County or its designees.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Post-award recordkeeping obligations excluded.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 7 : The selected sanitation company shall maintain such financial records and other records as may be </blockquote>
+<blockquote>Page 7 : prescribed by the County or applicable federal and state laws, rules and regulations.  These records </blockquote>
+<blockquote>Page 7 : shall be made available during the term of the contract or service agreement and the subsequent </blockquote>
+<blockquote>Page 7 : service period for examination, transcription and audit by the County or its designees.   </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<details><summary>Unmatched approved labels</summary>
+<p>DC-P01-R02: Deliver the proposal to Decatur County Board of Commissioners, 203 West Broughton Street, Bainbridge GA, 39817.</p>
+<p>DC-P01-R04: Do not submit the proposal by email.</p>
+<p>DC-P01-R05: Submit the proposal in a sealed package.</p>
+<p>DC-P01-R06: Clearly mark the company name on the outside of the package.</p>
+<p>DC-P01-R07: Clearly mark the RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County” on the outside of the package.</p>
+<p>DC-P01-R08: Include one original proposal.</p>
+<p>DC-P01-R09: Include seven copies of the proposal.</p>
+<p>DC-P01-R10: Include a USB drive containing a saved copy of the proposal.</p>
+<p>DC-P02-R02: Do not withdraw the proposal after the submission deadline.</p>
+<p>DC-P02-R03: Do not include handwritten notations.</p>
+<p>DC-P02-R04: Do not include handwritten corrections.</p>
+<p>DC-P02-R05: Bear all costs of preparing the proposal.</p>
+<p>DC-P02-R06: Clearly and specifically note any exceptions to the RFP conditions in the proposal.</p>
+<p>DC-P03-R02: Provide a flash drive containing the proposal.</p>
+<p>DC-P03-R03: Request explanations or clarifications in writing.</p>
+<p>DC-P03-R04: Submit clarification requests no later than 5 p.m. EST on November 21, 2025.</p>
+<p>DC-P03-R06: Submit the proposal by December 10, 2025.</p>
+<p>DC-P03-R07: Direct RFP inquiries to Randy Williams, Operations Manager (rwilliams@decaturcountyga.gov; (229) 248-3030 ext. 2).</p>
+<p>DC-P04-R03: Submit the proposal in a sealed package.</p>
+<p>DC-P04-R04: Label the package with the company name.</p>
+<p>DC-P04-R05: Label the package with the RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County.”</p>
+<p>DC-P04-R07: Send the proposal to Decatur County Board of Commissioners, 203 W. Broughton Street/P.O. Box 726, Bainbridge, GA 39817/39818.</p>
+<p>DC-P04-R08: Submit seven copies of the proposal.</p>
+<p>DC-P04-R10: Include a statement of availability and capability to dedicate time, personnel and resources to the service.</p>
+<p>DC-P04-R11: Include a statement demonstrating understanding of the proposed service.</p>
+<p>DC-P04-R12: Describe the proposed approach, methodologies, technologies and processes for delivering the service.</p>
+<p>DC-P04-R13: Describe relevant service experience, particularly with other municipalities.</p>
+<p>DC-P04-R14: Describe billing processes used with other municipalities.</p>
+<p>DC-P04-R15: Include a copy of the company business license.</p>
+<p>DC-P04-R16: Include proof of insurance.</p>
+<p>DC-P04-R17: Describe the current company structure, including counts of managers, drivers and customer service representatives.</p>
+<p>DC-P04-R18: Disclose any financial, business or other relationship with the County that may affect the contract outcome.</p>
+<p>DC-P04-R19: Provide a proposed service schedule with daily, weekly and quarterly tasks.</p>
+<p>DC-P04-R20: Itemize current quarterly and/or monthly rates for weekly curbside service.</p>
+<p>DC-P04-R21: State whether specially requested back-door service costs extra.</p>
+<p>DC-P04-R22: Provide projected service costs through 2030.</p>
+<p>DC-P04-R23: Itemize landfill delivery costs not included in monthly or quarterly fees.</p>
+<p>DC-P04-R24: Describe current billing practices.</p>
+<p>DC-P04-R25: Describe how the company anticipates billing Decatur County customers.</p>
+<p>DC-P05-R02: Provide a title page showing the RFP subject.</p>
+<p>DC-P05-R03: Show the company name on the title page.</p>
+<p>DC-P05-R04: Show the primary contact person’s name on the title page.</p>
+<p>DC-P05-R05: Show the primary contact person’s address on the title page.</p>
+<p>DC-P05-R06: Show the primary contact person’s telephone number on the title page.</p>
+<p>DC-P05-R07: Show the proposal date on the title page.</p>
+<p>DC-P05-R08: Include a table of contents identifying submitted materials by section and page number.</p>
+<p>DC-P05-R09: Arrange the detailed proposal in the order specified under Proposal Content.</p>
+<p>DC-P06-R02: Do not mark the entire proposal as proprietary.</p>
+<p>DC-P06-R03: Certify that the company, its officers, employees and agents presently have no interest that conflicts with the requested services.</p>
+<p>DC-P07-R02: Certify that the organization, officers and agents have not offered kickbacks or inducements to other bidding companies, suppliers, manufacturers or subcontractors in connection with the proposal.</p>
+<p>DC-P07-R03: Certify that the organization, officers and agents have not received kickbacks or inducements from other bidding companies, suppliers, manufacturers or subcontractors in connection with the proposal.</p>
+<p>DC-P07-R04: Certify that the company, its officers, employees and agents have not conferred payment, loans, subscriptions, advances, deposits, services or anything of more than nominal value on a public employee responsible for this procurement.</p>
+<p>DC-P07-R05: Avoid submitting more than one bid from the same individual or organization under the same or different names; such bids may be rejected.</p>
+</details>
+<h2>QWEN: prediction decisions</h2>
+<article><h3>Page 1 · p1-prediction-1</h3><blockquote>Proposals must be received no later than 5 p.m. on December 10, 2025 at the address below.</blockquote><p><b>Approved match:</b> DC-P01-R01<br><b>Evidence supports matched action:</b> No</p><p>Deadline action correct, but T024 omits 5 p.m.</p>
+<p><b>Approved label:</b> Ensure the County receives the proposal no later than 5 p.m. on December 10, 2025.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 1 T024: December 10, 2025 at the address below: </blockquote>
+<pre>Condition: None
+Deadline field: December 10, 2025 at 5 p.m.</pre></details></article>
+<article><h3>Page 1 · p1-prediction-2</h3><blockquote>An original copy must be signed by a representative authorized to bind the company.</blockquote><p><b>Approved match:</b> DC-P01-R03<br><b>Evidence supports matched action:</b> No</p><p>Signature action correct, but T031 omits authorized representative.</p>
+<p><b>Approved label:</b> Have the original proposal signed by a representative authorized to bind the company.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 1 T031: submitted by email are not acceptable and will not be considered.  The original signed submission </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 1 · p1-prediction-3</h3><blockquote>Proposals submitted by email are not acceptable and will not be considered.</blockquote><p><b>Approved match:</b> DC-P01-R04<br><b>Evidence supports matched action:</b> No</p><p>No-email action correct, but T030 does not contain the prohibition.</p>
+<p><b>Approved label:</b> Do not submit the proposal by email.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 1 T030: An original copy must be signed by a representative authorized to bind the company.  Proposals </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 1 · p1-prediction-4</h3><blockquote>The original signed submission with the name of the company and RFP title proposal is to be submitted in a sealed package with the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County” must be clearly marked on the outside of the packet.</blockquote><p><b>Approved match:</b> DC-P01-R05<br><b>Evidence supports matched action:</b> Yes</p><p>Compound output: one match for sealed packaging, supported by T032; other claimed details are not all cited.</p>
+<p><b>Approved label:</b> Submit the proposal in a sealed package.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 1 T032: with the name of the company and RFP title proposal is to be submitted in a sealed package with </blockquote>
+<blockquote>Page 1 T027: 203 West Broughton Street </blockquote>
+<blockquote>Page 1 T028: Bainbridge GA, 39817 </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 1 · p1-prediction-5</h3><blockquote>The sealed package must include one original, seven copies and a USB Drive with a copy of the proposal saved.</blockquote><p><b>Approved match:</b> DC-P01-R08<br><b>Evidence supports matched action:</b> Yes</p><p>Compound output: one match for original copy, supported by T035.</p>
+<p><b>Approved label:</b> Include one original proposal.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 1 T035: include one original, seven copies and a USB Drive with a copy of the proposal saved. </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 3 · p3-prediction-1</h3><blockquote>Transport residential garbage to the Decatur County Landfill.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Service transport is outside approved scope; citations also do not support it.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 3 T015: Eight (8) complete copies of the residential garbage collection service proposals in a hard copy form </blockquote>
+<blockquote>Page 3 T036: Proposal submittal deadline     December 10, 2025 </blockquote>
+<pre>Condition: None
+Deadline field: December 10, 2025</pre></details></article>
+<article><h3>Page 3 · p3-prediction-2</h3><blockquote>Eight (8) complete copies of the residential garbage collection service proposals in a hard copy form and a flash drive with the proposal.</blockquote><p><b>Approved match:</b> DC-P03-R01<br><b>Evidence supports matched action:</b> Yes</p><p>One match for eight hard copies supported by T015; flash-drive claim is not supported by these citations.</p>
+<p><b>Approved label:</b> Provide eight complete hard copies of the proposal.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 3 T015: Eight (8) complete copies of the residential garbage collection service proposals in a hard copy form </blockquote>
+<blockquote>Page 3 T036: Proposal submittal deadline     December 10, 2025 </blockquote>
+<pre>Condition: None
+Deadline field: December 10, 2025</pre></details></article>
+<article><h3>Page 3 · p3-prediction-3</h3><blockquote>The County Administrator, The Operations Manager, The Board of Commissioners, and the County Administrator should receive the hard copies for review.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Internal distribution to County reviewers is not a bidder submission requirement.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 3 T018: • The County Administrator </blockquote>
+<blockquote>Page 3 T019: • The Operations Manager </blockquote>
+<blockquote>Page 3 T020: • The Board of Commissioners </blockquote>
+<blockquote>Page 3 T022: Project Schedule </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 3 · p3-prediction-4</h3><blockquote>A verbal statement regarding clarifications by any person shall be non-binding.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Nonbinding verbal clarification is an interpretation rule.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 3 T026: A verbal statement regarding same by any person shall be non-binding.  The County is not liable for </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 3 · p3-prediction-5</h3><blockquote>Clarifications shall be submitted in writing by the respondent no later than 5 p.m. EST on November 21, 2025.</blockquote><p><b>Approved match:</b> DC-P03-R03<br><b>Evidence supports matched action:</b> Yes</p><p>One match for written clarification, supported by T028; condition field omitted.</p>
+<p><b>Approved label:</b> Request explanations or clarifications in writing.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 3 T027: any costs for compiling and submission of the RFP .  Any explanation or clarification desired by a </blockquote>
+<blockquote>Page 3 T028: respondent must be requested of the County representative in writing no later than 5 p.m. EST on </blockquote>
+<blockquote>Page 3 T029: November 21, 2025. </blockquote>
+<pre>Condition: None
+Deadline field: November 21, 2025</pre></details></article>
+<article><h3>Page 4 · p4-prediction-1</h3><blockquote>Proposals submitted by email are not acceptable and will not be considered.</blockquote><p><b>Approved match:</b> DC-P04-R01<br><b>Evidence supports matched action:</b> Yes</p><p>No-email prohibition is supported by T003.</p>
+<p><b>Approved label:</b> Do not submit proposals by email.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 T003: Proposals submitted by email are not acceptable and will not be considered.  An original signed </blockquote>
+<blockquote>Page 4 T008: order for it to be considered.  The proposal should address the items listed below and sent to: </blockquote>
+<pre>Condition: None
+Deadline field: by no later than 5 p.m. on December 10, 2025</pre></details></article>
+<article><h3>Page 4 · p4-prediction-2</h3><blockquote>The proposal shall be received by Decatur County by no later than 5 p.m. on December 10, 2025 in order for it to be considered.</blockquote><p><b>Approved match:</b> DC-P04-R06<br><b>Evidence supports matched action:</b> Yes</p><p>Full receipt deadline is supported by T007.</p>
+<p><b>Approved label:</b> Ensure receipt by the County no later than 5 p.m. on December 10, 2025.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 T007: The proposal shall be received by Decatur County by no later than 5 p.m. on December 10, 2025 in </blockquote>
+<blockquote>Page 4 T008: order for it to be considered.  The proposal should address the items listed below and sent to: </blockquote>
+<pre>Condition: None
+Deadline field: by no later than 5 p.m. on December 10, 2025</pre></details></article>
+<article><h3>Page 4 · p4-prediction-3</h3><blockquote>The company shall be responsible for preparing an effective, clear and concise proposal.</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Generic clear/concise preparation was excluded from atomic gold.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 T016: The company shall be responsible for preparing an effective, clear and concise proposal.  The </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 4 · p4-prediction-4</h3><blockquote>The company shall submit one (1) original signed proposal and seven (7) copies.</blockquote><p><b>Approved match:</b> DC-P04-R02<br><b>Evidence supports matched action:</b> No</p><p>Original signed proposal correct, but T018 only introduces the information list.</p>
+<p><b>Approved label:</b> Submit one original signed proposal.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 T018: information shall be included: </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 4 · p4-prediction-5</h3><blockquote>The proposal should address the items listed below and sent to:</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>No concrete content or destination stated.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 T010: Decatur County Board of Commissioners </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 4 · p4-prediction-6</h3><blockquote>The company shall disclose any financial, business or other relationship with the County that may have impact upon the outcome of this contract.</blockquote><p><b>Approved match:</b> DC-P04-R18<br><b>Evidence supports matched action:</b> No</p><p>Relationship disclosure action correct; T032 omits County relationship and effect on contract outcome.</p>
+<p><b>Approved label:</b> Disclose any financial, business or other relationship with the County that may affect the contract outcome.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 T032: 5. Conflict of Interest Statement: The company shall disclose any financial, business or other </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 4 · p4-prediction-7</h3><blockquote>Provide a realistic proposed service schedule designed to meet the County’s objectives with daily, weekly and quarterly tasks.</blockquote><p><b>Approved match:</b> DC-P04-R19<br><b>Evidence supports matched action:</b> No</p><p>Schedule action correct; T035 lacks the proposed-service-schedule instruction.</p>
+<p><b>Approved label:</b> Provide a proposed service schedule with daily, weekly and quarterly tasks.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 T035: objectives with daily, weekly and quarterly tasks.   </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 4 · p4-prediction-8</h3><blockquote>The proposal shall include: a. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly rates for weekly curbside service, whether or not specially requested back door service is extra, projections for service costs through 2030 and any landfill delivery costs not included in monthly or quarterly fees.</blockquote><p><b>Approved match:</b> DC-P04-R20<br><b>Evidence supports matched action:</b> No</p><p>Cost itemization action correct; T037 omits weekly curbside service and rates.</p>
+<p><b>Approved label:</b> Itemize current quarterly and/or monthly rates for weekly curbside service.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 T037: a. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 4 · p4-prediction-9</h3><blockquote>The proposal shall include: b. Manner of Billing: Describe your current billing practices and how your company anticipates billing Decatur County customers.</blockquote><p><b>Approved match:</b> DC-P04-R24<br><b>Evidence supports matched action:</b> Yes</p><p>One match for current billing practices, supported by T041; future billing claim lacks its continuation citation.</p>
+<p><b>Approved label:</b> Describe current billing practices.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 4 T041: b. Manner of Billing: Describe your current billing practices and how your company </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<article><h3>Page 7 · p7-prediction-1</h3><blockquote>The company shall not employ any subcontractor or person having a financial interest in any contract or agreement resulting from this RFP</blockquote><p><b>Approved match:</b> No match<br><b>Evidence supports matched action:</b> No</p><p>Post-award subcontracting excluded; additionally broadens conflicting interest to any financial interest.</p>
+<details><summary>Show cited evidence and fields</summary>
+<blockquote>Page 7 T003: any contract or agreement resulting from this RFP , no subcontractor or person having such an interest </blockquote>
+<pre>Condition: None
+Deadline field: None</pre></details></article>
+<details><summary>Unmatched approved labels</summary>
+<p>DC-P01-R02: Deliver the proposal to Decatur County Board of Commissioners, 203 West Broughton Street, Bainbridge GA, 39817.</p>
+<p>DC-P01-R06: Clearly mark the company name on the outside of the package.</p>
+<p>DC-P01-R07: Clearly mark the RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County” on the outside of the package.</p>
+<p>DC-P01-R09: Include seven copies of the proposal.</p>
+<p>DC-P01-R10: Include a USB drive containing a saved copy of the proposal.</p>
+<p>DC-P02-R01: Do not change the proposal after the submission deadline.</p>
+<p>DC-P02-R02: Do not withdraw the proposal after the submission deadline.</p>
+<p>DC-P02-R03: Do not include handwritten notations.</p>
+<p>DC-P02-R04: Do not include handwritten corrections.</p>
+<p>DC-P02-R05: Bear all costs of preparing the proposal.</p>
+<p>DC-P02-R06: Clearly and specifically note any exceptions to the RFP conditions in the proposal.</p>
+<p>DC-P03-R02: Provide a flash drive containing the proposal.</p>
+<p>DC-P03-R04: Submit clarification requests no later than 5 p.m. EST on November 21, 2025.</p>
+<p>DC-P03-R05: Submit questions by email.</p>
+<p>DC-P03-R06: Submit the proposal by December 10, 2025.</p>
+<p>DC-P03-R07: Direct RFP inquiries to Randy Williams, Operations Manager (rwilliams@decaturcountyga.gov; (229) 248-3030 ext. 2).</p>
+<p>DC-P04-R03: Submit the proposal in a sealed package.</p>
+<p>DC-P04-R04: Label the package with the company name.</p>
+<p>DC-P04-R05: Label the package with the RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County.”</p>
+<p>DC-P04-R07: Send the proposal to Decatur County Board of Commissioners, 203 W. Broughton Street/P.O. Box 726, Bainbridge, GA 39817/39818.</p>
+<p>DC-P04-R08: Submit seven copies of the proposal.</p>
+<p>DC-P04-R09: Include a letter expressing interest in being considered for the service.</p>
+<p>DC-P04-R10: Include a statement of availability and capability to dedicate time, personnel and resources to the service.</p>
+<p>DC-P04-R11: Include a statement demonstrating understanding of the proposed service.</p>
+<p>DC-P04-R12: Describe the proposed approach, methodologies, technologies and processes for delivering the service.</p>
+<p>DC-P04-R13: Describe relevant service experience, particularly with other municipalities.</p>
+<p>DC-P04-R14: Describe billing processes used with other municipalities.</p>
+<p>DC-P04-R15: Include a copy of the company business license.</p>
+<p>DC-P04-R16: Include proof of insurance.</p>
+<p>DC-P04-R17: Describe the current company structure, including counts of managers, drivers and customer service representatives.</p>
+<p>DC-P04-R21: State whether specially requested back-door service costs extra.</p>
+<p>DC-P04-R22: Provide projected service costs through 2030.</p>
+<p>DC-P04-R23: Itemize landfill delivery costs not included in monthly or quarterly fees.</p>
+<p>DC-P04-R25: Describe how the company anticipates billing Decatur County customers.</p>
+<p>DC-P05-R01: Provide responses in a standard format with binding on the left edge.</p>
+<p>DC-P05-R02: Provide a title page showing the RFP subject.</p>
+<p>DC-P05-R03: Show the company name on the title page.</p>
+<p>DC-P05-R04: Show the primary contact person’s name on the title page.</p>
+<p>DC-P05-R05: Show the primary contact person’s address on the title page.</p>
+<p>DC-P05-R06: Show the primary contact person’s telephone number on the title page.</p>
+<p>DC-P05-R07: Show the proposal date on the title page.</p>
+<p>DC-P05-R08: Include a table of contents identifying submitted materials by section and page number.</p>
+<p>DC-P05-R09: Arrange the detailed proposal in the order specified under Proposal Content.</p>
+<p>DC-P06-R01: Clearly designate proprietary information.</p>
+<p>DC-P06-R02: Do not mark the entire proposal as proprietary.</p>
+<p>DC-P06-R03: Certify that the company, its officers, employees and agents presently have no interest that conflicts with the requested services.</p>
+<p>DC-P07-R01: Certify that the organization, officers, employees and agents are not parties to collusive action or fraud.</p>
+<p>DC-P07-R02: Certify that the organization, officers and agents have not offered kickbacks or inducements to other bidding companies, suppliers, manufacturers or subcontractors in connection with the proposal.</p>
+<p>DC-P07-R03: Certify that the organization, officers and agents have not received kickbacks or inducements from other bidding companies, suppliers, manufacturers or subcontractors in connection with the proposal.</p>
+<p>DC-P07-R04: Certify that the company, its officers, employees and agents have not conferred payment, loans, subscriptions, advances, deposits, services or anything of more than nominal value on a public employee responsible for this procurement.</p>
+<p>DC-P07-R05: Avoid submitting more than one bid from the same individual or organization under the same or different names; such bids may be rejected.</p>
+</details>
+<h2>All frozen approved labels and source quotations</h2>
+<details><summary>Page 1 — 10 approved labels</summary>
+<p><b>DC-P01-R01</b> Ensure the County receives the proposal no later than 5 p.m. on December 10, 2025.</p>
+<blockquote>Residential garbage service providers are solely responsible for ensuring proposals are received by the 
+county on or before the submittal deadline.  Proposals must be received no later than 5 p.m. on 
+December 10, 2025 at the address below:</blockquote>
+<p><b>DC-P01-R02</b> Deliver the proposal to Decatur County Board of Commissioners, 203 West Broughton Street, Bainbridge GA, 39817.</p>
+<blockquote>December 10, 2025 at the address below: 
+ 
+Decatur County Board of Commissioners 
+203 West Broughton Street 
+Bainbridge GA, 39817</blockquote>
+<p><b>DC-P01-R03</b> Have the original proposal signed by a representative authorized to bind the company.</p>
+<blockquote>An original copy must be signed by a representative authorized to bind the company.  Proposals 
+submitted by email are not acceptable and will not be considered.  The original signed submission 
+with the name of the company and RFP title proposal is to be submitted in a sealed package with 
+the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of 
+Decatur County” must be clearly marked on the outside of the packet.  The sealed package must 
+include one original, seven copies and a USB Drive with a copy of the proposal saved.</blockquote>
+<p><b>DC-P01-R04</b> Do not submit the proposal by email.</p>
+<blockquote>An original copy must be signed by a representative authorized to bind the company.  Proposals 
+submitted by email are not acceptable and will not be considered.  The original signed submission 
+with the name of the company and RFP title proposal is to be submitted in a sealed package with 
+the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of 
+Decatur County” must be clearly marked on the outside of the packet.  The sealed package must 
+include one original, seven copies and a USB Drive with a copy of the proposal saved.</blockquote>
+<p><b>DC-P01-R05</b> Submit the proposal in a sealed package.</p>
+<blockquote>An original copy must be signed by a representative authorized to bind the company.  Proposals 
+submitted by email are not acceptable and will not be considered.  The original signed submission 
+with the name of the company and RFP title proposal is to be submitted in a sealed package with 
+the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of 
+Decatur County” must be clearly marked on the outside of the packet.  The sealed package must 
+include one original, seven copies and a USB Drive with a copy of the proposal saved.</blockquote>
+<p><b>DC-P01-R06</b> Clearly mark the company name on the outside of the package.</p>
+<blockquote>An original copy must be signed by a representative authorized to bind the company.  Proposals 
+submitted by email are not acceptable and will not be considered.  The original signed submission 
+with the name of the company and RFP title proposal is to be submitted in a sealed package with 
+the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of 
+Decatur County” must be clearly marked on the outside of the packet.  The sealed package must 
+include one original, seven copies and a USB Drive with a copy of the proposal saved.</blockquote>
+<p><b>DC-P01-R07</b> Clearly mark the RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County” on the outside of the package.</p>
+<blockquote>An original copy must be signed by a representative authorized to bind the company.  Proposals 
+submitted by email are not acceptable and will not be considered.  The original signed submission 
+with the name of the company and RFP title proposal is to be submitted in a sealed package with 
+the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of 
+Decatur County” must be clearly marked on the outside of the packet.  The sealed package must 
+include one original, seven copies and a USB Drive with a copy of the proposal saved.</blockquote>
+<p><b>DC-P01-R08</b> Include one original proposal.</p>
+<blockquote>An original copy must be signed by a representative authorized to bind the company.  Proposals 
+submitted by email are not acceptable and will not be considered.  The original signed submission 
+with the name of the company and RFP title proposal is to be submitted in a sealed package with 
+the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of 
+Decatur County” must be clearly marked on the outside of the packet.  The sealed package must 
+include one original, seven copies and a USB Drive with a copy of the proposal saved.</blockquote>
+<p><b>DC-P01-R09</b> Include seven copies of the proposal.</p>
+<blockquote>An original copy must be signed by a representative authorized to bind the company.  Proposals 
+submitted by email are not acceptable and will not be considered.  The original signed submission 
+with the name of the company and RFP title proposal is to be submitted in a sealed package with 
+the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of 
+Decatur County” must be clearly marked on the outside of the packet.  The sealed package must 
+include one original, seven copies and a USB Drive with a copy of the proposal saved.</blockquote>
+<p><b>DC-P01-R10</b> Include a USB drive containing a saved copy of the proposal.</p>
+<blockquote>An original copy must be signed by a representative authorized to bind the company.  Proposals 
+submitted by email are not acceptable and will not be considered.  The original signed submission 
+with the name of the company and RFP title proposal is to be submitted in a sealed package with 
+the name of the firm and RFP title “Residential Garbage Services for the Unincorporated Areas of 
+Decatur County” must be clearly marked on the outside of the packet.  The sealed package must 
+include one original, seven copies and a USB Drive with a copy of the proposal saved.</blockquote>
+</details>
+<details><summary>Page 2 — 6 approved labels</summary>
+<p><b>DC-P02-R01</b> Do not change the proposal after the submission deadline.</p>
+<blockquote>Proposals cannot be changed or withdrawn after the submittal deadline.</blockquote>
+<p><b>DC-P02-R02</b> Do not withdraw the proposal after the submission deadline.</p>
+<blockquote>Proposals cannot be changed or withdrawn after the submittal deadline.</blockquote>
+<p><b>DC-P02-R03</b> Do not include handwritten notations.</p>
+<blockquote>No handwritten notations or 
+corrections will be allowed.</blockquote>
+<p><b>DC-P02-R04</b> Do not include handwritten corrections.</p>
+<blockquote>No handwritten notations or 
+corrections will be allowed.</blockquote>
+<p><b>DC-P02-R05</b> Bear all costs of preparing the proposal.</p>
+<blockquote>The responding company is solely responsible for all costs related to the 
+preparation of the proposal.</blockquote>
+<p><b>DC-P02-R06</b> Clearly and specifically note any exceptions to the RFP conditions in the proposal.</p>
+<blockquote>Submission of a proposal indicates acceptance by the 
+company of the conditions contained in the request for proposals, unless clearly and specifically 
+noted in the proposal submitted and confirmed in the contract between the Decatur County Board of 
+Commissioners and the firm selected.</blockquote>
+</details>
+<details><summary>Page 3 — 7 approved labels</summary>
+<p><b>DC-P03-R01</b> Provide eight complete hard copies of the proposal.</p>
+<blockquote>Eight (8) complete copies of the residential garbage collection service proposals in a hard copy form 
+and a flash drive with the proposal.</blockquote>
+<p><b>DC-P03-R02</b> Provide a flash drive containing the proposal.</p>
+<blockquote>Eight (8) complete copies of the residential garbage collection service proposals in a hard copy form 
+and a flash drive with the proposal.</blockquote>
+<p><b>DC-P03-R03</b> Request explanations or clarifications in writing.</p>
+<blockquote>Any explanation or clarification desired by a 
+respondent must be requested of the County representative in writing no later than 5 p.m. EST on 
+November 21, 2025.</blockquote>
+<p><b>DC-P03-R04</b> Submit clarification requests no later than 5 p.m. EST on November 21, 2025.</p>
+<blockquote>Any explanation or clarification desired by a 
+respondent must be requested of the County representative in writing no later than 5 p.m. EST on 
+November 21, 2025.</blockquote>
+<p><b>DC-P03-R05</b> Submit questions by email.</p>
+<blockquote>Deadline for submitting questions by email   November 21, 2025</blockquote>
+<p><b>DC-P03-R06</b> Submit the proposal by December 10, 2025.</p>
+<blockquote>Proposal submittal deadline     December 10, 2025</blockquote>
+<p><b>DC-P03-R07</b> Direct RFP inquiries to Randy Williams, Operations Manager (rwilliams@decaturcountyga.gov; (229) 248-3030 ext. 2).</p>
+<blockquote>Inquires concerning the Request for Proposals and the subject of the Request for Proposals must be 
+made to: 
+ 
+Randy Williams 
+Operations Manager – rwilliams@decaturcountyga.gov or (229) 248-3030 ext. 2</blockquote>
+</details>
+<details><summary>Page 4 — 25 approved labels</summary>
+<p><b>DC-P04-R01</b> Do not submit proposals by email.</p>
+<blockquote>Proposals submitted by email are not acceptable and will not be considered.  An original signed 
+proposal is to be submitted in a sealed package with the name of the Company and RFP title 
+“Residential Garbage Services for the Unincorporated Areas of Decatur County.</blockquote>
+<p><b>DC-P04-R02</b> Submit one original signed proposal.</p>
+<blockquote>Proposals submitted by email are not acceptable and will not be considered.  An original signed 
+proposal is to be submitted in a sealed package with the name of the Company and RFP title 
+“Residential Garbage Services for the Unincorporated Areas of Decatur County.</blockquote>
+<p><b>DC-P04-R03</b> Submit the proposal in a sealed package.</p>
+<blockquote>Proposals submitted by email are not acceptable and will not be considered.  An original signed 
+proposal is to be submitted in a sealed package with the name of the Company and RFP title 
+“Residential Garbage Services for the Unincorporated Areas of Decatur County.</blockquote>
+<p><b>DC-P04-R04</b> Label the package with the company name.</p>
+<blockquote>Proposals submitted by email are not acceptable and will not be considered.  An original signed 
+proposal is to be submitted in a sealed package with the name of the Company and RFP title 
+“Residential Garbage Services for the Unincorporated Areas of Decatur County.</blockquote>
+<p><b>DC-P04-R05</b> Label the package with the RFP title “Residential Garbage Services for the Unincorporated Areas of Decatur County.”</p>
+<blockquote>Proposals submitted by email are not acceptable and will not be considered.  An original signed 
+proposal is to be submitted in a sealed package with the name of the Company and RFP title 
+“Residential Garbage Services for the Unincorporated Areas of Decatur County.</blockquote>
+<p><b>DC-P04-R06</b> Ensure receipt by the County no later than 5 p.m. on December 10, 2025.</p>
+<blockquote>The proposal shall be received by Decatur County by no later than 5 p.m. on December 10, 2025 in 
+order for it to be considered.</blockquote>
+<p><b>DC-P04-R07</b> Send the proposal to Decatur County Board of Commissioners, 203 W. Broughton Street/P.O. Box 726, Bainbridge, GA 39817/39818.</p>
+<blockquote>sent to: 
+ 
+Decatur County Board of Commissioners 
+203 W. Broughton Street/P .O. Box 726 
+Bainbridge, GA 39817/39818</blockquote>
+<p><b>DC-P04-R08</b> Submit seven copies of the proposal.</p>
+<blockquote>The 
+company shall submit one (1) original signed proposal and seven (7) copies.  The following 
+information shall be included:</blockquote>
+<p><b>DC-P04-R09</b> Include a letter expressing interest in being considered for the service.</p>
+<blockquote>1. Letter of Interest: Please include a letter expressing the company’s interest in being considered 
+for the service.  Include a statement regarding the company’s availability and capability to 
+dedicate time, personnel and resources to this service.</blockquote>
+<p><b>DC-P04-R10</b> Include a statement of availability and capability to dedicate time, personnel and resources to the service.</p>
+<blockquote>1. Letter of Interest: Please include a letter expressing the company’s interest in being considered 
+for the service.  Include a statement regarding the company’s availability and capability to 
+dedicate time, personnel and resources to this service.</blockquote>
+<p><b>DC-P04-R11</b> Include a statement demonstrating understanding of the proposed service.</p>
+<blockquote>2. Understanding and Approach: Please include a statement demonstrating your understanding 
+of the proposed service.  Describe your approach to achieving the service successfully, 
+methodologies, technologies and processes you would employ.</blockquote>
+<p><b>DC-P04-R12</b> Describe the proposed approach, methodologies, technologies and processes for delivering the service.</p>
+<blockquote>2. Understanding and Approach: Please include a statement demonstrating your understanding 
+of the proposed service.  Describe your approach to achieving the service successfully, 
+methodologies, technologies and processes you would employ.</blockquote>
+<p><b>DC-P04-R13</b> Describe relevant service experience, particularly with other municipalities.</p>
+<blockquote>3. Relevant Experience: Please include information describing the service experience, particularly 
+with other municipalities.  Written references are preferred.  Include billing processes you 
+have with other municipalities.</blockquote>
+<p><b>DC-P04-R14</b> Describe billing processes used with other municipalities.</p>
+<blockquote>3. Relevant Experience: Please include information describing the service experience, particularly 
+with other municipalities.  Written references are preferred.  Include billing processes you 
+have with other municipalities.</blockquote>
+<p><b>DC-P04-R15</b> Include a copy of the company business license.</p>
+<blockquote>4. Company Information: This section should contain a copy of the company’s business license, 
+proof of insurance and description of current company structure including the number of 
+managers, drivers and customer service representatives.</blockquote>
+<p><b>DC-P04-R16</b> Include proof of insurance.</p>
+<blockquote>4. Company Information: This section should contain a copy of the company’s business license, 
+proof of insurance and description of current company structure including the number of 
+managers, drivers and customer service representatives.</blockquote>
+<p><b>DC-P04-R17</b> Describe the current company structure, including counts of managers, drivers and customer service representatives.</p>
+<blockquote>4. Company Information: This section should contain a copy of the company’s business license, 
+proof of insurance and description of current company structure including the number of 
+managers, drivers and customer service representatives.</blockquote>
+<p><b>DC-P04-R18</b> Disclose any financial, business or other relationship with the County that may affect the contract outcome.</p>
+<blockquote>5. Conflict of Interest Statement: The company shall disclose any financial, business or other 
+relationship with the County that may have impact upon the outcome of this contract.</blockquote>
+<p><b>DC-P04-R19</b> Provide a proposed service schedule with daily, weekly and quarterly tasks.</p>
+<blockquote>6. Work Schedule: Provide a realistic proposed service schedule designed to meet the County’s 
+objectives with daily, weekly and quarterly tasks.</blockquote>
+<p><b>DC-P04-R20</b> Itemize current quarterly and/or monthly rates for weekly curbside service.</p>
+<blockquote>7. Cost Proposal: The proposal shall include:  
+a. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly 
+rates for weekly curbside service, whether or not specially requested back door service 
+is extra, projections for service costs through 2030 and any landfill delivery costs not 
+included in monthly or quarterly fees.</blockquote>
+<p><b>DC-P04-R21</b> State whether specially requested back-door service costs extra.</p>
+<blockquote>7. Cost Proposal: The proposal shall include:  
+a. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly 
+rates for weekly curbside service, whether or not specially requested back door service 
+is extra, projections for service costs through 2030 and any landfill delivery costs not 
+included in monthly or quarterly fees.</blockquote>
+<p><b>DC-P04-R22</b> Provide projected service costs through 2030.</p>
+<blockquote>7. Cost Proposal: The proposal shall include:  
+a. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly 
+rates for weekly curbside service, whether or not specially requested back door service 
+is extra, projections for service costs through 2030 and any landfill delivery costs not 
+included in monthly or quarterly fees.</blockquote>
+<p><b>DC-P04-R23</b> Itemize landfill delivery costs not included in monthly or quarterly fees.</p>
+<blockquote>7. Cost Proposal: The proposal shall include:  
+a. Breakdown of Service Costs: Separate itemization for current quarterly and/or monthly 
+rates for weekly curbside service, whether or not specially requested back door service 
+is extra, projections for service costs through 2030 and any landfill delivery costs not 
+included in monthly or quarterly fees.</blockquote>
+<p><b>DC-P04-R24</b> Describe current billing practices.</p>
+<blockquote>b. Manner of Billing: Describe your current billing practices and how your company 
+anticipates billing Decatur County customers.</blockquote>
+<p><b>DC-P04-R25</b> Describe how the company anticipates billing Decatur County customers.</p>
+<blockquote>b. Manner of Billing: Describe your current billing practices and how your company 
+anticipates billing Decatur County customers.</blockquote>
+</details>
+<details><summary>Page 5 — 9 approved labels</summary>
+<p><b>DC-P05-R01</b> Provide responses in a standard format with binding on the left edge.</p>
+<blockquote>For ease of handling, all 
+responses are to be provided in a standard format with binding on the left side edge.</blockquote>
+<p><b>DC-P05-R02</b> Provide a title page showing the RFP subject.</p>
+<blockquote>1. Title Page showing the request for proposals subject; the company’s name; the name, address 
+and telephone number of the primary contact person; and the date of the proposal.</blockquote>
+<p><b>DC-P05-R03</b> Show the company name on the title page.</p>
+<blockquote>1. Title Page showing the request for proposals subject; the company’s name; the name, address 
+and telephone number of the primary contact person; and the date of the proposal.</blockquote>
+<p><b>DC-P05-R04</b> Show the primary contact person’s name on the title page.</p>
+<blockquote>1. Title Page showing the request for proposals subject; the company’s name; the name, address 
+and telephone number of the primary contact person; and the date of the proposal.</blockquote>
+<p><b>DC-P05-R05</b> Show the primary contact person’s address on the title page.</p>
+<blockquote>1. Title Page showing the request for proposals subject; the company’s name; the name, address 
+and telephone number of the primary contact person; and the date of the proposal.</blockquote>
+<p><b>DC-P05-R06</b> Show the primary contact person’s telephone number on the title page.</p>
+<blockquote>1. Title Page showing the request for proposals subject; the company’s name; the name, address 
+and telephone number of the primary contact person; and the date of the proposal.</blockquote>
+<p><b>DC-P05-R07</b> Show the proposal date on the title page.</p>
+<blockquote>1. Title Page showing the request for proposals subject; the company’s name; the name, address 
+and telephone number of the primary contact person; and the date of the proposal.</blockquote>
+<p><b>DC-P05-R08</b> Include a table of contents identifying submitted materials by section and page number.</p>
+<blockquote>2. Table of contents identifying the materials submitted by section and page number.</blockquote>
+<p><b>DC-P05-R09</b> Arrange the detailed proposal in the order specified under Proposal Content.</p>
+<blockquote>3. Detailed Proposal following the order set forth in the Proposal Content.</blockquote>
+</details>
+<details><summary>Page 6 — 3 approved labels</summary>
+<p><b>DC-P06-R01</b> Clearly designate proprietary information.</p>
+<blockquote>Any information that is proprietary must be clearly 
+designated.  Marking the entire proposal as proprietary will be neither accepted nor honored.</blockquote>
+<p><b>DC-P06-R02</b> Do not mark the entire proposal as proprietary.</p>
+<blockquote>Any information that is proprietary must be clearly 
+designated.  Marking the entire proposal as proprietary will be neither accepted nor honored.</blockquote>
+<p><b>DC-P06-R03</b> Certify that the company, its officers, employees and agents presently have no interest that conflicts with the requested services.</p>
+<blockquote>By submitting a proposal, the sanitation company covenants that the company, its officers, employees 
+and/or agents presently have no interest, and shall not acquire any interest, direct or indirect,</blockquote>
+<blockquote>financial or otherwise, which would conflict in any manner or degree with the performance of the 
+services requested herein by the County.</blockquote>
+</details>
+<details><summary>Page 7 — 5 approved labels</summary>
+<p><b>DC-P07-R01</b> Certify that the organization, officers, employees and agents are not parties to collusive action or fraud.</p>
+<blockquote>Each company certifies that it’s organization, officers, employees and/or agents are not a party to any 
+collusive action or fraud.</blockquote>
+<p><b>DC-P07-R02</b> Certify that the organization, officers and agents have not offered kickbacks or inducements to other bidding companies, suppliers, manufacturers or subcontractors in connection with the proposal.</p>
+<blockquote>The company certifies that its organization, officers and/or agents have not 
+offered or received any kickbacks or inducements from any other bidding company, supplier, 
+manufacturer, or subcontractor in connection with the proposal</blockquote>
+<p><b>DC-P07-R03</b> Certify that the organization, officers and agents have not received kickbacks or inducements from other bidding companies, suppliers, manufacturers or subcontractors in connection with the proposal.</p>
+<blockquote>The company certifies that its organization, officers and/or agents have not 
+offered or received any kickbacks or inducements from any other bidding company, supplier, 
+manufacturer, or subcontractor in connection with the proposal</blockquote>
+<p><b>DC-P07-R04</b> Certify that the company, its officers, employees and agents have not conferred payment, loans, subscriptions, advances, deposits, services or anything of more than nominal value on a public employee responsible for this procurement.</p>
+<blockquote>and that the company, its officers, 
+employees and/or agents have not conferred on any public employee having official responsibility for 
+this procurement transaction any payment, loan, subscription, advance, deposit of money, services or 
+anything of more than nominal value.</blockquote>
+<p><b>DC-P07-R05</b> Avoid submitting more than one bid from the same individual or organization under the same or different names; such bids may be rejected.</p>
+<blockquote>More than one bid from an individual, company, 
+partnership, corporation or association under the same or different names may be rejected.</blockquote>
+</details>
+</body></html>

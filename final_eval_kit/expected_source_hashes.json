@@ -1,0 +1,13 @@
+{
+  "created_at": "20261121T223416Z",
+  "purpose": "Pre-evaluation code snapshot",
+  "files": {
+    "scripts/run_rules_baseline_v1.py": "7e5e179c4209d6079c73827d77033e4e0a42c7392dbbaf00710bd1687297c993",
+    "scripts/run_core_llm_gpu.py": "472849ce8efa9f154ae17fbc4d5967b52206e8dc6020e8eb686aef37782c6e9c",
+    "scripts/core_llm_cpu.py": "e87d01bab228eca2179c662e41cf3765b7cd8fd90b788ae83cc48c5f5fb4cb3c",
+    "src/extraction/core_llm_bridge.py": "7afbe9b6efd9dcaee7140a415716bcaef7dd2b0e9e7341171b509a65fa6d517b",
+    "docs/core_scoring_protocol_v1.md": "d88978999ed5b4768a31e5d31df61c0b160642104bb23f6338545fdb91b3faad",
+    "docs/core_llm_bridge_v1.md": "a8de924404a8d0d12250529fa4ba4c03fbd041ff45e9eab0035674f75701efdc",
+    "scripts/prepare_development_sections_v2.py": "01d6d9ff78331797e01ac0f484450b0ae634a0cd29f822cbb2f980cef53585a5"
+  }
+}

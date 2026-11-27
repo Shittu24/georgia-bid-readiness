@@ -1,0 +1,15 @@
+{
+  "recorded_at_utc": "2026-11-26T16:15:17.549457+00:00",
+  "approved_by": "Ibrahim Shittu",
+  "source": "Explicit approval in conversation",
+  "reported_reviewers_total": 6,
+  "additional_reviewers": 5,
+  "reviewer_count_basis": "User reports six independent reviewers: Ibrahim Shittu and five others. Additional reviewer identities and individual rating sheets were not collected in the project artifacts.",
+  "scope": "User endorsed the scoring recommendations, explicitly confirmed the five highlighted adjudication examples, and clarified that all six reviewers reviewed independently rather than as a group.",
+  "method": "Assistant-proposed scoring followed by six independent human reviews, as reported by Ibrahim Shittu.",
+  "independent_ratings_collected": false,
+  "inter_rater_agreement": "Not measured; individual rating sheets are not available in the project artifacts.",
+  "draft_sha256": "f7a21f4ddeec6d82115c1801bd5fea621243fc9012b1290840b8632a8b56de6f",
+  "scores_changed": false,
+  "independent_review_reported": true
+}
